@@ -119,42 +119,50 @@
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. การระบุแหล่งที่มา (Attribution), LTV & ROI, วงจรชีวิต และ TopN Ranklist
+
+วัดผลการมีส่วนร่วมของช่องทางอย่างลึกซึ้ง มูลค่าสะสมตามกลุ่มผู้ใช้ (LTV / CAC / จุดคุ้มทุน ROI) และการเปลี่ยนแปลงระยะวงจรชีวิตผู้ใช้
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
-      <p align="center"><b>Attribution</b>: First-touch, last-touch, linear, U-shaped & decay models</p>
+      <img src="docs/readme/attribution-analysis.png" alt="การวิเคราะห์การระบุแหล่งที่มาหลายจุดสัมผัส ABI - สัดส่วนการมีส่วนร่วมในการแปลงของช่องทางและรายละเอียด" title="การวิเคราะห์การระบุแหล่งที่มา" width="100%" />
+      <p align="center"><b>การวิเคราะห์การระบุแหล่งที่มา</b>: รองรับโมเดลสัมผัสแรก สัมผัสสุดท้าย เชิงเส้น รูปตัวยู และการลดทอนตามเวลา เพื่อวัดผลช่องทาง</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
-      <p align="center"><b>LTV & ROI</b>: Cumulative LTV growth curves, CAC payback line & milestone matrix</p>
+      <img src="docs/readme/ltv-analysis.png" alt="การวิเคราะห์ LTV และ ROI ตามกลุ่ม ABI - กราฟมูลค่าสะสมตามกลุ่มและเส้นคุ้มทุน CAC" title="การวิเคราะห์ LTV & ROI" width="100%" />
+      <p align="center"><b>การวิเคราะห์ LTV & ROI</b>: กราฟการเติบโตของ LTV สะสม, เส้นคุ้มทุน CAC, และเมทริกซ์รายละเอียดตามขั้นตอน</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
-      <p align="center"><b>Lifecycle</b>: New, Retained, Resurrected & Churned user stage trends</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="การวิเคราะห์วงจรชีวิตผู้ใช้ ABI - การกระจายของผู้ใช้ใหม่ คงอยู่ กลับมา และเลิกใช้งาน" title="การวิเคราะห์วงจรชีวิต" width="100%" />
+      <p align="center"><b>การวิเคราะห์วงจรชีวิต</b>: แสดงแนวโน้มและโครงสร้างของผู้ใช้ใหม่ ใช้งานต่อเนื่อง คงอยู่ กลับมา และสูญเสียอย่างชัดเจน</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
-      <p align="center"><b>TopN Ranklist</b>: Real-time multi-metric user leaderboard with profile drill-down</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="การวิเคราะห์กระดานจัดอันดับ TopN ABI - ลีดเดอร์บอร์ดผู้ใช้หลักที่มีมูลค่าสูงแบบเรียลไทม์หลายตัววัด" title="การวิเคราะห์อันดับ" width="100%" />
+      <p align="center"><b>กระดานจัดอันดับ TopN</b>: อันดับหลายตัววัดแบบเรียลไทม์เพื่อค้นหาผู้ใช้หลักอย่างรวดเร็วพร้อมการเจาะลึกโปรไฟล์</p>
     </td>
   </tr>
 </table>
 
 ### 4. ผู้ใช้งานพร้อมกัน (PCU/ACU) และ Self-Service SQL
 
+การตรวจสอบการทำงานพร้อมกันสำหรับบริการแบบเรียลไทม์ และการสำรวจคำสั่ง SQL ตามความต้องการอย่างยืดหยุ่นในแซนด์บ็อกซ์ที่แยกเฉพาะ
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
-      <p align="center"><b>Concurrency (PCU/ACU)</b>: Peak & Average Concurrent Users with peak-to-average ratios</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="การวิเคราะห์ผู้ใช้ออนไลน์พร้อมกัน ABI - แนวโน้มออนไลน์พร้อมกันสูงสุด (PCU) และเฉลี่ย (ACU)" title="การวิเคราะห์ผู้ใช้ออนไลน์พร้อมกัน" width="100%" />
+      <p align="center"><b>การวิเคราะห์ผู้ใช้ออนไลน์พร้อมกัน (PCU/ACU)</b>: ติดตามจำนวนผู้ใช้สูงสุดและเฉลี่ยพร้อมอัตราส่วนสูงสุดต่อเฉลี่ย</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
-      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, templates & instant charts</p>
+      <img src="docs/readme/sql-analysis.png" alt="โต๊ะทำงาน SQL แบบบริการตนเอง ABI - แซนด์บ็อกซ์แบบอ่านอย่างเดียวพร้อมการสร้างแผนภูมิได้ทันที" title="การวิเคราะห์ SQL แบบบริการตนเอง" width="100%" />
+      <p align="center"><b>SQL แบบบริการตนเอง</b>: แซนด์บ็อกซ์ SQL แบบอ่านอย่างเดียวที่แยกแต่ละผู้เช่า พร้อมคลังเทมเพลตและการแปลงเป็นแผนภูมิได้ทันที</p>
     </td>
   </tr>
 </table>
@@ -181,6 +189,16 @@
 ดูแลพจนานุกรมข้อมูลให้สะอาดและเป็นระเบียบ ตรวจสอบความถูกต้องของเพย์โหลดการติดตามอีเวนต์แบบโต้ตอบ และควบคุมการเข้าถึงของทีมด้วยระบบสิทธิ์ระดับองค์กร
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="การจัดการสกีมาอีเวนต์และพจนานุกรมข้อมูลเมทาดาทาของ ABI" title="ธรรมาภิบาลข้อมูลเมทาดาทา" width="100%" />
@@ -263,7 +281,7 @@ OLAP แบบคอลัมน์เรียลไทม์สำหรับ
 - **เลเยอร์การจัดเก็บข้อมูลและ OLAP (Storage & OLAP Layer)**: StarRocks มอบประสิทธิภาพการสืบค้นเชิงวิเคราะห์ในระดับต่ำกว่าวินาทีสำหรับตารางอีเวนต์ขนาดมหึมา โปรไฟล์ผู้ใช้ และกลุ่มเป้าหมาย; MySQL จัดเก็บข้อมูลเมทาดาทา เลย์เอาต์แดชบอร์ด และการตั้งค่า RBAC; Redis จัดการเซสชันที่ใช้งานอยู่และการจำกัดอัตราการเรียกใช้
 - **เลเยอร์บริการและแอปพลิเคชัน (Service & Application Layer)**: แบ็กเอนด์ Go แปลงเงื่อนไขการสืบค้นจากหน้าจอให้เป็น SQL วิเคราะห์ที่ปลอดภัยและมีพารามิเตอร์ พร้อมการแยกข้อมูลระดับโปรเจกต์อย่างเข้มงวด ให้บริการแก่ฟรอนต์เอนด์ React + TypeScript + ECharts สำหรับการวิเคราะห์และแดชบอร์ดที่ตอบสนองอย่างรวดเร็ว
 
-### 5. สรุปเทคโนโลยีที่ใช้ (Tech Stack)
+### 3. สรุปเทคโนโลยีที่ใช้ (Tech Stack)
 
 | เลเยอร์ | เทคโนโลยีหลัก | บทบาทและหน้าที่ |
 | :--- | :--- | :--- |

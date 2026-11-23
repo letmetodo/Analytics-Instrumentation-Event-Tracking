@@ -119,6 +119,10 @@
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. 增長歸因、LTV 變現與用戶生命週期分析
 
 深入衡量渠道投放貢獻、隊列累計商業價值（LTV / CAC / ROI 回本線）及用戶活躍生命週期階段遷移。
@@ -185,6 +189,16 @@
 提供規範化的數據資產目錄、低門檻的線上模擬回報校驗工具，以及清晰完善的企業後台權限體系。
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="ABI 元數據事件字典與埋點資產治理" title="元數據事件管理" width="100%" />
@@ -267,7 +281,7 @@ Session 管理 · 分散式快取與存取限流")]
 - **儲存與分析引擎層**：依託 StarRocks 列式儲存與向量化引擎支撐海量事件分析、留存計算與大規模人群圈選；MySQL 承載業務元數據、報表配置與權限體系；Redis 負責 Session 與高頻快取。
 - **分析服務與前端互動層**：Go 後端將前端視覺化查詢條件動態轉化為高效安全的分析查詢，並實現專案級數據隔離；React + TypeScript + ECharts 前端提供流暢的自助分析工作台與拖曳式 BI 儀表板。
 
-### 5. 技術棧速覽
+### 3. 技術棧速覽
 
 | 領域 | 核心技術選型 | 職責概述 |
 | :--- | :--- | :--- |

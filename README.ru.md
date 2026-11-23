@@ -119,42 +119,50 @@
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. Атрибуция, LTV и ROI, жизненный цикл и рейтинг TopN
+
+Глубокая оценка вклада рекламных каналов, накопительной ценности когорт (окупаемость LTV / CAC / ROI) и переходов по этапам жизненного цикла.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
-      <p align="center"><b>Attribution</b>: First-touch, last-touch, linear, U-shaped & decay models</p>
+      <img src="docs/readme/attribution-analysis.png" alt="Анализ многоканальной атрибуции ABI — вклад каналов в конверсию и детализация касаний" title="Анализ атрибуции" width="100%" />
+      <p align="center"><b>Анализ атрибуции</b>: модели первого, последнего касания, линейная, U-образная и временного спада для оценки вклада каналов</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
-      <p align="center"><b>LTV & ROI</b>: Cumulative LTV growth curves, CAC payback line & milestone matrix</p>
+      <img src="docs/readme/ltv-analysis.png" alt="Анализ LTV и ROI когорт ABI — кривые накопительной ценности и линия окупаемости CAC" title="Анализ LTV и ROI" width="100%" />
+      <p align="center"><b>Анализ LTV и ROI</b>: накопительные кривые LTV, линия окупаемости CAC и матрица этапов</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
-      <p align="center"><b>Lifecycle</b>: New, Retained, Resurrected & Churned user stage trends</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="Анализ жизненного цикла пользователей ABI — распределение новых, удержанных, вернувшихся и ушедших" title="Анализ жизненного цикла" width="100%" />
+      <p align="center"><b>Анализ жизненного цикла</b>: динамика и структура новых, постоянных, удержанных, реактивированных и потерянных пользователей</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
-      <p align="center"><b>TopN Ranklist</b>: Real-time multi-metric user leaderboard with profile drill-down</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="Анализ рейтинга TopN ABI — многомерная таблица лидеров ключевых пользователей в реальном времени" title="Рейтинговый анализ" width="100%" />
+      <p align="center"><b>Рейтинг TopN</b>: многомерные рейтинги в реальном времени с прямым переходом к профилям пользователей</p>
     </td>
   </tr>
 </table>
 
 ### 4. Одновременный онлайн (PCU/ACU) и Self-Service SQL
 
+Мониторинг одновременного онлайна для сервисов реального времени и гибкие ad-hoc SQL-запросы в изолированной песочнице.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
-      <p align="center"><b>Concurrency (PCU/ACU)</b>: Peak & Average Concurrent Users with peak-to-average ratios</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="Анализ одновременного онлайна ABI — пиковый онлайн (PCU) и средний онлайн (ACU)" title="Анализ онлайна" width="100%" />
+      <p align="center"><b>Одновременный онлайн (PCU/ACU)</b>: отслеживание пикового (PCU) и среднего (ACU) онлайна с коэффициентами пиковой нагрузки</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
-      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, templates & instant charts</p>
+      <img src="docs/readme/sql-analysis.png" alt="Рабочая область Self-Service SQL ABI — изолированная песочница в режиме чтения и быстрая визуализация" title="Self-Service SQL" width="100%" />
+      <p align="center"><b>Self-Service SQL</b>: изолированная SQL-песочница только для чтения, библиотека шаблонов и мгновенное построение графиков</p>
     </td>
   </tr>
 </table>
@@ -181,6 +189,16 @@
 Поддержание чистоты словарей данных, интерактивная валидация трекинговых событий и управление командным доступом на уровне корпоративных стандартов безопасности.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="Управление схемами событий и словарями метаданных ABI" title="Управление метаданными" width="100%" />
@@ -263,7 +281,7 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 - **Уровень хранения и OLAP-аналитики**: СУБД StarRocks обеспечивает субсекундное выполнение аналитических запросов по миллиардам событий, профилям пользователей и когортам; MySQL хранит метаданные, конфигурации дашбордов и настройки RBAC; Redis управляет активными сессиями и распределенным ограничением частоты запросов.
 - **Уровень сервисов и приложений**: бэкенд на Go динамически транслирует визуальные параметры запросов в безопасный параметризованный аналитический SQL со строгой изоляцией проектов, взаимодействуя с производительным интерфейсом аналитики и дашбордов на React + TypeScript + ECharts.
 
-### 5. Сводная таблица технологического стека
+### 3. Сводная таблица технологического стека
 
 | Уровень | Ключевые технологии | Назначение |
 | :--- | :--- | :--- |

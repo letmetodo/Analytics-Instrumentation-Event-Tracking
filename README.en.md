@@ -6,7 +6,7 @@
 
 **An all-in-one, self-hosted analytics platform built for product growth, lifecycle operations, game publishing, and data teams**
 
-Unifying **Cross-Platform Event Tracking · Real-Time Streaming ETL · High-Speed OLAP · 13 Behavioral & Growth Models · Self-Service SQL · Interactive BI Dashboards · Enterprise RBAC**
+Unifying **Cross-Platform Event Tracking · Real-Time Streaming ETL · High-Speed OLAP · 13 Behavioral & Growth Models · Self-Service SQL · Interactive BI Dashboards · Smart Alerts & Subscriptions · Enterprise RBAC**
 
 <p>
   <strong>🌐 Language / 语言 / 言語:</strong>
@@ -64,7 +64,8 @@ Unifying **Cross-Platform Event Tracking · Real-Time Streaming ETL · High-Spee
 | **📊 13 Self-Service Analytics Models** | Includes **Event Analysis** (multi-metric formulas, YoY/MoM, anomaly detection & quadrant views), **Funnel**, **Retention**, **User Path**, **Distribution**, **Interval**, and **User Property Analysis**, plus **Multi-Touch Attribution**, **LTV & ROI**, **User Lifecycle**, **PCU/ACU Concurrency**, **TopN Ranklist**, and **Self-Service SQL Sandbox**. |
 | **🎯 Customer 360° & Segmentation** | Unifies anonymous device IDs and authenticated user accounts across platforms; provides **Customer 360° profiles & behavioral timelines**, **rule-based dynamic segments**, **offline batch imports**, **one-click segment saving from charts**, and **scheduled dynamic user tags**. |
 | **🧩 All-Model Interactive BI Dashboards** | Multi-workspace folder organization, drag-and-drop grid layouts supporting **all 13 analytics models**, dashboard-wide time/filter synchronization, compact chart modes, and team sharing. |
-| **🔌 Metadata & Tracking Governance** | Centralized multi-project, multi-timezone event dictionaries, property schemas, and business metrics; built-in **Live SDK Debug Playground** for payload validation, plus ingestion & error observability logs. |
+| **🔌 Metadata & Tracking Governance** | Centralized multi-project, multi-timezone event dictionaries, property schemas, and business metrics; built-in **Tenant Read-Only SQL Sandbox** and **Live SDK Debug Playground** for payload validation, plus ingestion & error observability logs. |
+| **🔔 Smart Alerts & Scheduled Subscriptions** | Multi-group **metric threshold & anomaly alerting**, plus **scheduled report and dashboard subscriptions** (summary cards + CSV attachments) delivered via Feishu, Email, and custom Webhooks. |
 | **🔐 Enterprise RBAC & Global UX** | Fine-grained user, role, and **Menu / Page / Button RBAC** permissions, strict project-level data isolation, and audit logs; native **13-language UI**, Light/Dark themes, and anti-leakage screen watermarks. |
 
 ---
@@ -118,9 +119,9 @@ A zero-code exploration workspace for product managers, growth teams, and analys
   </tr>
 </table>
 
-### 2. Cohort Retention & User Path Exploration
+### 2. Cohort Retention, User Path & Distribution Insights
 
-Dedicated visual models for tracking long-term engagement and discovering high-converting user journeys.
+Dedicated visual models for tracking long-term engagement, high-converting user journeys, and frequency/amount distributions with adaptive quantile bucketing.
 
 <table>
   <tr>
@@ -134,6 +135,9 @@ Dedicated visual models for tracking long-term engagement and discovering high-c
     </td>
   </tr>
 </table>
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing and Interval Trends" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing and full-period interval trends for user frequency and spend tiers</p>
 
 ### 3. Attribution, LTV & ROI, Lifecycle, and TopN Ranklist
 
@@ -196,11 +200,21 @@ Drill down seamlessly from aggregate metrics to individual user timelines, and b
   </tr>
 </table>
 
-### 6. Metadata Governance, Live SDK Playground & RBAC Permissions
+### 6. Smart Alerts, Subscriptions, Governance & RBAC
 
-Maintain clean event schemas, validate tracking payloads in real time, and govern team access with granular RBAC controls.
+Automate metric anomaly alerts and scheduled report delivery, maintain clean event schemas, validate tracking payloads in real time, and govern access with granular RBAC.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions - Summary Cards and Multi-Channel Delivery" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Deliver daily/weekly/monthly report & dashboard summaries with CSV attachments</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules - Real-Time Metric Monitoring" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Configure metric threshold alerts with Feishu, Email, and Webhook notifications</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="ABI Metadata Event Dictionary and Tracking Governance" title="Metadata Governance" width="100%" />

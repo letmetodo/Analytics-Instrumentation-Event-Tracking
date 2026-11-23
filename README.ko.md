@@ -119,6 +119,10 @@
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. 어트리뷰션, LTV & ROI, 라이프사이클 및 TopN 랭크리스트
 
 채널별 전환 기여도, 코호트 누적 LTV 및 CAC 손익분기점(ROI), 사용자 라이프사이클 단계 변화를 심층 분석합니다.
@@ -126,21 +130,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI 멀티터치 어트리뷰션 분석" title="어트리뷰션 분석" width="100%" />
+      <img src="docs/readme/attribution-analysis.png" alt="ABI 멀티터치 어트리뷰션 분석 - 채널 전환 기여도 분석" title="어트리뷰션 분석" width="100%" />
       <p align="center"><b>어트리뷰션 분석</b>: 첫 터치, 마지막 터치, 선형, U자형 및 시간 감쇠 모델 지원</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV 및 ROI 코호트 분석" title="LTV & ROI 분석" width="100%" />
+      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV 및 ROI 코호트 분석 - 코호트 누적 가치 곡선 및 CAC 손익분기선" title="LTV & ROI 분석" width="100%" />
       <p align="center"><b>LTV & ROI 분석</b>: 누적 LTV 성장 곡선, CAC 손익분기선 및 마일스톤 테이블</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI 사용자 라이프사이클 분석" title="라이프사이클 분석" width="100%" />
+      <img src="docs/readme/lifecycle-analysis.png" alt="ABI 사용자 라이프사이클 분석 - 신규, 유지, 복귀 및 이탈 사용자 분포" title="라이프사이클 분석" width="100%" />
       <p align="center"><b>라이프사이클 분석</b>: 신규, 유지, 복귀 및 이탈 사용자 단계별 추이 시각화</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN 랭크리스트 분석" title="TopN 랭크리스트" width="100%" />
+      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN 랭크리스트 분석 - 고가치 핵심 사용자 실시간 리더보드" title="TopN 랭크리스트" width="100%" />
       <p align="center"><b>TopN 랭크리스트</b>: 다중 지표 실시간 순위 및 사용자 프로필 드릴다운</p>
     </td>
   </tr>
@@ -153,11 +157,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU 동시 접속 분석" title="동시 접속 분석" width="100%" />
+      <img src="docs/readme/concurrency-analysis.png" alt="ABI 동시 접속 분석 - 최대 동시 접속(PCU) 및 평균 동시 접속(ACU) 추이" title="동시 접속 분석" width="100%" />
       <p align="center"><b>동시 접속 분석 (PCU/ACU)</b>: 최대 동시 접속(PCU) 및 평균 동시 접속(ACU) 추이 분석</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI 셀프 서비스 SQL 워크벤치" title="셀프 서비스 SQL" width="100%" />
+      <img src="docs/readme/sql-analysis.png" alt="ABI 셀프 서비스 SQL 워크벤치 - 읽기 전용 샌드박스 및 원클릭 차트 시각화" title="셀프 서비스 SQL" width="100%" />
       <p align="center"><b>셀프 서비스 SQL</b>: 읽기 전용 샌드박스, 프리셋 템플릿 및 원클릭 차트 시각화</p>
     </td>
   </tr>
@@ -185,6 +189,16 @@
 표준화된 데이터 자산 카탈로그, 간편한 온라인 시뮬레이션 전송 검증 도구, 체계적인 엔터프라이즈 관리자 권한 시스템을 제공합니다.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="ABI 메타데이터 이벤트 사전 및 트래킹 자산 거버넌스" title="메타데이터 이벤트 관리" width="100%" />
@@ -267,7 +281,7 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 - **스토리지 및 분석 엔진 계층**: StarRocks 컬럼형 스토리지와 벡터화 연산 엔진을 통해 대규모 이벤트 분석, 코호트 리텐션 연산 및 대량 사용자 세그멘테이션을 초고속으로 지원합니다. MySQL은 비즈니스 메타데이터, 리포트 구성 및 권한 체계를 저장하며, Redis는 세션 관리와 고빈도 캐싱을 담당합니다.
 - **분석 서비스 및 프론트엔드 상호작용 계층**: Go 백엔드는 사용자의 시각적 쿼리 조건을 안전하고 최적화된 SQL로 동적 변환하며 프로젝트 단위 데이터 격리를 보장합니다. React + TypeScript + ECharts 기반 프론트엔드는 직관적인 셀프서브 분석 및 드래그 앤 드롭 BI 대시보드 경험을 선사합니다.
 
-### 5. 기술 스택 개요
+### 3. 기술 스택 개요
 
 | 영역 | 핵심 기술 스택 | 주요 역할 및 책임 |
 | :--- | :--- | :--- |

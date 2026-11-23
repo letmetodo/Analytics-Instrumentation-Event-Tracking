@@ -118,42 +118,50 @@ Các mô hình trực quan hóa chuyên dụng để theo dõi tỷ lệ giữ c
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. Phân bổ (Attribution), LTV & ROI, Vòng đời & Bảng xếp hạng TopN
+
+Đo lường chuyên sâu đóng góp của các kênh chuyển đổi, giá trị tích lũy theo đoàn hệ (đường hoàn vốn LTV / CAC / ROI) và dịch chuyển vòng đời người dùng.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
-      <p align="center"><b>Attribution</b>: First-touch, last-touch, linear, U-shaped & decay models</p>
+      <img src="docs/readme/attribution-analysis.png" alt="Phân tích phân bổ đa điểm chạm ABI - Tỷ lệ đóng góp chuyển đổi kênh và chi tiết" title="Phân tích phân bổ" width="100%" />
+      <p align="center"><b>Phân tích phân bổ</b>: Mô hình chạm đầu, chạm cuối, tuyến tính, hình chữ U và suy giảm theo thời gian để định lượng đóng góp</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
-      <p align="center"><b>LTV & ROI</b>: Cumulative LTV growth curves, CAC payback line & milestone matrix</p>
+      <img src="docs/readme/ltv-analysis.png" alt="Phân tích LTV và ROI đoàn hệ ABI - Đường cong giá trị tích lũy đoàn hệ và đường hoàn vốn CAC" title="Phân tích LTV & ROI" width="100%" />
+      <p align="center"><b>Phân tích LTV & ROI</b>: Đường cong tăng trưởng LTV tích lũy, đường hòa vốn CAC và ma trận mốc theo giai đoạn</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
-      <p align="center"><b>Lifecycle</b>: New, Retained, Resurrected & Churned user stage trends</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="Phân tích vòng đời người dùng ABI - Phân bố người dùng mới, duy trì, quay lại và rời bỏ" title="Phân tích vòng đời" width="100%" />
+      <p align="center"><b>Phân tích vòng đời</b>: Trực quan hóa xu hướng giai đoạn và cơ cấu người dùng mới, liên tục, giữ chân, quay lại và rời bỏ</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
-      <p align="center"><b>TopN Ranklist</b>: Real-time multi-metric user leaderboard with profile drill-down</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="Phân tích bảng xếp hạng TopN ABI - Bảng xếp hạng đa chỉ số theo thời gian thực của người dùng giá trị cao" title="Phân tích bảng xếp hạng" width="100%" />
+      <p align="center"><b>Bảng xếp hạng TopN</b>: Xếp hạng đa chỉ số theo thời gian thực với khả năng xem chi tiết trực tiếp vào hồ sơ người dùng</p>
     </td>
   </tr>
 </table>
 
 ### 4. Đồng thời (PCU/ACU) & SQL Tự phục vụ
 
+Giám sát đồng thời theo thời gian thực cho vận hành dịch vụ và khám phá SQL tùy biến linh hoạt trong hộp cát cô lập dữ liệu.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
-      <p align="center"><b>Concurrency (PCU/ACU)</b>: Peak & Average Concurrent Users with peak-to-average ratios</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="Phân tích đồng thời ABI - Xu hướng trực tuyến đỉnh (PCU) và trung bình đồng thời (ACU)" title="Phân tích đồng thời" width="100%" />
+      <p align="center"><b>Phân tích đồng thời (PCU/ACU)</b>: Theo dõi lượng người dùng đỉnh và trung bình cùng tỷ lệ đỉnh trên trung bình</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
-      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, templates & instant charts</p>
+      <img src="docs/readme/sql-analysis.png" alt="Bàn làm việc SQL tự phục vụ ABI - Hộp cát chỉ đọc cô lập và trực quan hóa tức thì" title="Phân tích SQL tự phục vụ" width="100%" />
+      <p align="center"><b>SQL tự phục vụ</b>: Hộp cát SQL chỉ đọc cô lập theo khách thuê, thư viện mẫu và tạo biểu đồ tức thì</p>
     </td>
   </tr>
 </table>
@@ -180,6 +188,16 @@ Xem chi tiết liền mạch từ các chỉ số KPI tổng hợp đến luồn
 Duy trì từ điển dữ liệu chuẩn hóa, xác thực tải trọng theo dõi sự kiện trực tiếp và quản trị quyền truy cập nhóm với các cấp phân quyền chuẩn doanh nghiệp.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="Quản trị lược đồ sự kiện và từ điển siêu dữ liệu ABI" title="Quản trị siêu dữ liệu" width="100%" />
@@ -262,7 +280,7 @@ Phân tích hành vi · Bảng điều khiển BI · Bàn làm việc quản tr�
 - **Tầng lưu trữ & OLAP**: StarRocks cung cấp sức mạnh cho các truy vấn phân tích dưới một giây trên các bảng sự kiện khổng lồ, hồ sơ người dùng và các nhóm đối tượng; MySQL lưu trữ siêu dữ liệu, bố cục bảng điều khiển và cấu hình RBAC; Redis quản lý phiên đăng nhập và giới hạn tốc độ truy cập.
 - **Tầng dịch vụ & Ứng dụng**: Phía sau viết bằng Go biên dịch các điều kiện truy vấn trực quan thành SQL phân tích an toàn, được tham số hóa với cơ chế cô lập dự án nghiêm ngặt, phục vụ giao diện người dùng phân tích và bảng điều khiển nhạy bén bằng React + TypeScript + ECharts.
 
-### 5. Tóm tắt ngăn xếp công nghệ
+### 3. Tóm tắt ngăn xếp công nghệ
 
 | Tầng | Công nghệ cốt lõi | Vai trò |
 | :--- | :--- | :--- |

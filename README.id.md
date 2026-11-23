@@ -119,42 +119,50 @@ Visualisasi khusus untuk pemantauan retensi dan penemuan alur pengguna, ditenaga
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. Atribusi, LTV & ROI, Siklus Hidup & Peringkat TopN
+
+Ukur secara mendalam kontribusi saluran, nilai kumulatif kohor (garis impas LTV / CAC / ROI), dan pergeseran siklus hidup pengguna.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
-      <p align="center"><b>Attribution</b>: First-touch, last-touch, linear, U-shaped & decay models</p>
+      <img src="docs/readme/attribution-analysis.png" alt="Analisis atribusi multi-sentuhan ABI - Kontribusi konversi saluran dan perincian langkah" title="Analisis Atribusi" width="100%" />
+      <p align="center"><b>Analisis Atribusi</b>: Model sentuhan pertama, terakhir, linear, bentuk-U, dan peluruhan waktu untuk mengukur kontribusi</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
-      <p align="center"><b>LTV & ROI</b>: Cumulative LTV growth curves, CAC payback line & milestone matrix</p>
+      <img src="docs/readme/ltv-analysis.png" alt="Analisis LTV dan ROI ABI - Kurva nilai kumulatif kohor dan garis impas CAC" title="Analisis LTV & ROI" width="100%" />
+      <p align="center"><b>Analisis LTV & ROI</b>: Kurva pertumbuhan LTV kumulatif, garis impas CAC, dan matriks pencapaian per tahap</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
-      <p align="center"><b>Lifecycle</b>: New, Retained, Resurrected & Churned user stage trends</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="Analisis siklus hidup pengguna ABI - Distribusi pengguna baru, bertahan, aktif kembali, dan berhenti" title="Analisis Siklus Hidup" width="100%" />
+      <p align="center"><b>Analisis Siklus Hidup</b>: Tren tahapan dan proporsi pengguna baru, aktif berkelanjutan, bertahan, reaktivasi, dan berhenti</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
-      <p align="center"><b>TopN Ranklist</b>: Real-time multi-metric user leaderboard with profile drill-down</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="Analisis papan peringkat TopN ABI - Papan peringkat pengguna utama multi-metrik real-time" title="Analisis Papan Peringkat" width="100%" />
+      <p align="center"><b>Papan Peringkat TopN</b>: Peringkat multi-metrik real-time dengan penelusuran langsung ke profil pengguna</p>
     </td>
   </tr>
 </table>
 
 ### 4. Konkurensi (PCU/ACU) & SQL Layanan Mandiri
 
+Pemantauan konkurensi langsung untuk operasional real-time dan eksplorasi kueri SQL ad-hoc yang fleksibel dalam sandbox terisolasi.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
-      <p align="center"><b>Concurrency (PCU/ACU)</b>: Peak & Average Concurrent Users with peak-to-average ratios</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="Analisis konkurensi ABI - Pengguna bersamaan puncak (PCU) dan rata-rata (ACU)" title="Analisis Konkurensi" width="100%" />
+      <p align="center"><b>Analisis Konkurensi (PCU/ACU)</b>: Pantau pengguna puncak (PCU) dan rata-rata (ACU) dengan rasio puncak terhadap rata-rata</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
-      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, templates & instant charts</p>
+      <img src="docs/readme/sql-analysis.png" alt="Meja kerja SQL mandiri ABI - Sandbox baca-saja terisolasi dan visualisasi instan" title="Analisis SQL Mandiri" width="100%" />
+      <p align="center"><b>SQL Mandiri</b>: Sandbox SQL baca-saja terisolasi per tenant, pustaka templat, dan visualisasi bagan instan</p>
     </td>
   </tr>
 </table>
@@ -181,6 +189,16 @@ Telusuri data dengan mulus dari KPI agregat hingga ke aliran event pengguna indi
 Pertahankan kamus data yang bersih, validasi muatan pelacakan event secara interaktif, dan atur akses tim dengan izin keamanan tingkat enterprise.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="Tata Kelola Skema Event dan Kamus Metadata ABI" title="Tata Kelola Metadata" width="100%" />
@@ -263,7 +281,7 @@ Analisis Perilaku · Dasbor BI · Konsol Tata Kelola Data"]
 - **Lapisan Penyimpanan & OLAP (Storage & OLAP Layer)**: StarRocks mendukung kueri analitik sub-detik di atas tabel event raksasa, profil pengguna, dan kohor audiens; MySQL menyimpan metadata, tata letak dasbor, dan konfigurasi RBAC; Redis mengelola sesi aktif dan pembatasan laju (rate limiting).
 - **Lapisan Layanan & Aplikasi (Service & Application Layer)**: Backend Go mengompilasi kondisi kueri visual menjadi SQL analitik yang aman dan berparameter dengan isolasi proyek yang ketat, melayani antarmuka analisis dan dasbor React + TypeScript + ECharts yang responsif.
 
-### 5. Ringkasan Tech Stack
+### 3. Ringkasan Tech Stack
 
 | Lapisan | Teknologi Inti | Peran & Tanggung Jawab |
 | :--- | :--- | :--- |

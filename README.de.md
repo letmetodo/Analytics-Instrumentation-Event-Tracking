@@ -118,42 +118,50 @@ Maßgeschneiderte Visualisierungen für Retention-Tracking und die Erkennung von
   </tr>
 </table>
 
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing & full-period interval trends</p>
+
 ### 3. Attribution, LTV & ROI, Lifecycle und TopN-Rangliste
+
+Messung der Kampagnen- und Kanalbeiträge, kumulierter Kohortenwert (LTV / CAC-Amortisation) und Übergänge im Nutzerlebenszyklus.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
-      <p align="center"><b>Attribution</b>: First-touch, last-touch, linear, U-shaped & decay models</p>
+      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch-Attributionsanalyse - Kanal-Konversionsbeiträge und Detailaufschlüsselung" title="Attributionsanalyse" width="100%" />
+      <p align="center"><b>Attributionsanalyse</b>: Erstkontakt-, Letztkontakt-, lineare, U-förmige und zeitliche Zerfallsmodelle zur Quantifizierung des Kanalbeitrags</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
-      <p align="center"><b>LTV & ROI</b>: Cumulative LTV growth curves, CAC payback line & milestone matrix</p>
+      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV- und ROI-Kohortenanalyse - Kumulierte LTV-Wachstumskurve und CAC-Amortisationslinie" title="LTV- & ROI-Analyse" width="100%" />
+      <p align="center"><b>LTV- & ROI-Analyse</b>: Kumulierte LTV-Wachstumskurven, CAC-Break-even-Linie und Meilenstein-Matrix</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
-      <p align="center"><b>Lifecycle</b>: New, Retained, Resurrected & Churned user stage trends</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="ABI Nutzerlebenszyklusanalyse - Verteilung von neuen, gehaltenen, reaktivierten und abgewanderten Nutzern" title="Lebenszyklusanalyse" width="100%" />
+      <p align="center"><b>Lebenszyklusanalyse</b>: Visualisierung von Trends und Phasenverteilungen für neue, daueraktive, gehaltene, reaktivierte und abgewanderte Nutzer</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
-      <p align="center"><b>TopN Ranklist</b>: Real-time multi-metric user leaderboard with profile drill-down</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN-Ranglistenanalyse - Echtzeit-Bestenliste für hochwertige Kernnutzer über mehrere Metriken" title="Ranglistenanalyse" width="100%" />
+      <p align="center"><b>TopN-Rangliste</b>: Echtzeit-Rangliste mit mehreren Metriken und direktem Drilldown auf Nutzerprofile</p>
     </td>
   </tr>
 </table>
 
 ### 4. Nebenläufigkeit (PCU/ACU) & Self-Service-SQL
 
+Gleichzeitige Überwachung der Nebenläufigkeit für Live-Betrieb und flexible Ad-hoc-SQL-Erkundung in einer mandantenisolierten Sandbox.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
-      <p align="center"><b>Concurrency (PCU/ACU)</b>: Peak & Average Concurrent Users with peak-to-average ratios</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="ABI Analyse der gleichzeitigen Nutzer - Spitzenwerte (PCU) und Durchschnittswerte (ACU)" title="Analyse der gleichzeitigen Nutzer" width="100%" />
+      <p align="center"><b>Analyse der gleichzeitigen Nutzer (PCU/ACU)</b>: Spitzenwerte (PCU) und durchschnittliche Nutzerzahlen (ACU) mit Verhältnisanalyse</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
-      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, templates & instant charts</p>
+      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service-SQL-Arbeitsbereich - Schreibgeschützte Mandanten-Sandbox und Sofort-Visualisierung" title="Self-Service-SQL-Analyse" width="100%" />
+      <p align="center"><b>Self-Service-SQL</b>: Mandantenisolierte, schreibgeschützte SQL-Sandbox mit Vorlagen und Sofort-Diagrammerstellung</p>
     </td>
   </tr>
 </table>
@@ -180,6 +188,16 @@ Nahtloser Drilldown von aggregierten KPIs auf individuelle Ereignisströme einze
 Saubere Datenkataloge pflegen, Ereignis-Tracking-Payloads interaktiv validieren und den Teamzugriff mit unternehmensweiten Berechtigungen steuern.
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Automated daily/weekly/monthly report & dashboard delivery (Summary + CSV)</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Real-time metric threshold monitoring via Feishu, Email & Webhooks</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/readme/meta-events-governance.png" alt="ABI Ereignisschemata und Metadaten-Wörterbuch-Governance" title="Metadaten-Governance" width="100%" />
@@ -262,7 +280,7 @@ Verhaltensanalyse · BI-Dashboards · Governance-Konsole"]
 - **Speicher- & OLAP-Schicht**: StarRocks ermöglicht analytische Abfragen im Subsekundenbereich über riesige Ereignistabellen, Nutzerprofile und Zielgruppenkohorten hinweg; MySQL speichert Metadaten, Dashboard-Layouts und RBAC-Konfigurationen; Redis verwaltet aktive Sitzungen und Rate Limits.
 - **Service- & Anwendungsschicht**: Das Go-Backend kompiliert visuelle Abfragebedingungen in sicheres, parametrisiertes analytisches SQL mit strikter Projektisolation und bedient ein responsives Analyse- und Dashboard-Frontend auf Basis von React + TypeScript + ECharts.
 
-### 5. Zusammenfassung des Technologie-Stacks
+### 3. Zusammenfassung des Technologie-Stacks
 
 | Schicht | Kerntechnologien | Rolle |
 | :--- | :--- | :--- |
