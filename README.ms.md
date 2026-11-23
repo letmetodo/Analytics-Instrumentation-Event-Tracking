@@ -1,0 +1,286 @@
+<div align="center">
+
+<img src="docs/readme/abi-logo.svg" alt="ABI Logo" title="ABI - Enterprise UBA & BI Platform" width="84" height="84" />
+
+# ABI — Platform Analitik Tingkah Laku Pengguna (UBA) & Risikan Perniagaan (BI) Perusahaan
+
+**Sistem analitik hos-sendiri semua-dalam-satu untuk pertumbuhan produk, operasi, permainan dan pasukan data**
+
+Menggabungkan **Penjejakan Peristiwa Merentas Platform · Penstriman ETL Masa Nyata · OLAP Berkelajuan Tinggi · 13 Model Analitik · SQL Layan Diri · Papan Pemuka BI Interaktif · Amaran Pintar & Langganan · RBAC Perusahaan**
+
+<p>
+  <strong>🌐 Language / 语言 / 言語:</strong>
+  <a href="README.md">简体中文</a> ·
+  <a href="README.zh-TW.md">繁體中文</a> ·
+  <a href="README.en.md">English</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.pt.md">Português</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.nl.md">Nederlands</a> ·
+  <a href="README.pl.md">Polski</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.ar.md">العربية</a> ·
+  <a href="README.hi.md">हिन्दी</a> ·
+  <a href="README.vi.md">Tiếng Việt</a> ·
+  <a href="README.th.md">ไทย</a> ·
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.ms.md"><b>Bahasa Melayu</b></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Frontend-React_%7C_TypeScript_%7C_Tailwind_CSS-006BE6?style=flat-square&logo=react&logoColor=white" alt="React TypeScript Frontend" />
+  <img src="https://img.shields.io/badge/Backend-Go_%7C_Gin_%7C_GORM-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go Backend" />
+  <img src="https://img.shields.io/badge/Streaming-Apache_Flink_%7C_Kafka-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Flink Kafka Streaming" />
+  <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
+  <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
+  <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
+  <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Commercial_Inquiry-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contact baidushanxivip@gmail.com" /></a>
+</p>
+
+<p>
+  <a href="#features">Ciri Teras</a> •
+  <a href="#models">13 Model</a> •
+  <a href="#scenarios">Kegunaan</a> •
+  <a href="#screenshots">Tangkap Layar</a> •
+  <a href="#architecture">Seni Bina</a> •
+  <a href="#sdks">SDK</a> •
+  <a href="#contact">Hubungi</a>
+</p>
+
+<br />
+
+<img src="docs/readme/signin-portal.png" alt="ABI Enterprise UBA & BI Platform Portal" title="ABI Analytics Platform" width="100%" />
+
+</div>
+
+---
+
+<a id="features"></a>
+
+## ✨ Ciri Teras
+
+**ABI (AnyLink Behavioral Intelligence)** ialah platform **Analitik Tingkah Laku Pengguna (UBA)** dan **Risikan Perniagaan (BI)** gred perusahaan yang sedia digunakan. Ia menyatukan penjejakan peristiwa, pemprosesan penstriman masa nyata, penerokaan layan diri, pertanyaan SQL, segmentasi pengguna dan papan pemuka BI dengan sokongan penuh penempatan peribadi.
+
+| Modul | Keupayaan Utama |
+| :--- | :--- |
+| **📊 13 Model Analitik Layan Diri** | Termasuk **Analisis Peristiwa** (formula berbilang metrik, YoY/MoM, pengesanan anomali), **Corong (Funnel)**, **Pengekalan (Retention)**, **Laluan Pengguna**, **Taburan**, **Selang Masa**, **Sifat Pengguna**, serta **Atribusi Pelbagai Sentuhan**, **LTV & ROI**, **Kitaran Hayat**, **Keserentakan PCU/ACU**, **Senarai Kedudukan TopN** dan **Kotak Pasir SQL**. |
+| **🎯 Profil Pelanggan 360° & Segmentasi** | Menyatukan ID peranti tanpa nama dan akaun pengguna; menyediakan **profil 360° & garis masa tingkah laku**, **segmen dinamik**, **import kelompok** dan **tag berjadual**. |
+| **🧩 Papan Pemuka BI Interaktif** | Berbilang ruang kerja dan folder, susun atur seret-dan-lepas untuk **semua 13 model analitik**, penapis masa global dan perkongsian pasukan. |
+| **🔌 Tadbir Urus Metadata & Penjejakan** | Kamus peristiwa dan skema sifat berpusat; **Kotak Pasir SQL Baca-Sahaja**, **Taman Permainan SDK Langsung** dan log ralat. |
+| **🔔 Amaran Pintar & Langganan Berjadual** | Peraturan amaran ambang & anomali serta **penghantaran laporan berjadual** (Kad Ringkasan + CSV) melalui Feishu, E-mel dan Webhook. |
+| **🔐 RBAC Perusahaan & UX Global** | Kawalan akses **Menu / Halaman / Butang RBAC** terperinci, pengasingan projek, log audit, tema Cerah/Gelap dan tera air skrin. |
+
+---
+
+<a id="models"></a>
+
+## 🧠 13 Model Analitik Tingkah Laku & Pertumbuhan
+
+| Category | Models | Capabilities |
+| :--- | :--- | :--- |
+| **Tingkah Laku Teras** | **Peristiwa / Sifat Pengguna** | Formula berbilang metrik, perbandingan tempoh, pecahan berbilang dimensi & anomali |
+| **Penukaran & Pengekalan** | **Corong / Pengekalan / Selang** | Diagnostik penukaran & keciciran, peta haba kohort, taburan masa penukaran |
+| **Aliran & Taburan** | **Laluan Pengguna / Taburan** | Gambar rajah aliran Sankey ke hadapan & ke belakang, pengelompokan kuantil adaptif |
+| **Pertumbuhan & Atribusi** | **Atribusi / Kedudukan TopN** | Model sentuhan pertama, terakhir, linear, bentuk-U; papan pendahulu TopN masa nyata |
+| **Pengewangan & Kitaran** | **LTV & ROI / Kitaran Hayat** | Lengkung LTV terkumpul, garis pulang modal CAC; trend Baharu/Kekal/Pulih/Hilang |
+| **Masa Nyata & SQL** | **Keserentakan (PCU/ACU) / SQL** | Pemantauan PCU/ACU; kotak pasir SQL terasing penyewa dengan templat & carta segera |
+
+---
+
+<a id="scenarios"></a>
+
+## 🌍 Kes Penggunaan Lazim
+
+- **Pertumbuhan Web, Mudah Alih & Aplikasi Mini**: Ukur penerimaan ciri baharu, optimumkan corong pendaftaran dan tingkatkan pengekalan.
+- **E-Dagang & Runcit Digital**: Nilai sumbangan saluran iklan, jejaki tempoh bayar balik CAC/LTV dan sasarkan segmen VIP.
+- **Pembangunan & Penerbitan Permainan**: Pantau keserentakan PCU/ACU secara langsung, senarai pembelanja tertinggi dan LTV kohort.
+- **Platform Data Peribadi Perusahaan**: Penghantaran berasaskan kontena untuk awan peribadi dengan kedaulatan data penuh.
+
+---
+
+<a id="screenshots"></a>
+
+## 📸 Tangkap Layar Modul
+
+<img src="docs/readme/event-analysis.png" alt="ABI Event Analysis Workbench" title="Event Analysis Workbench" width="100%" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/dashboard-workspace.png" alt="ABI BI Dashboard Workspace" title="BI Dashboard Workspace" width="100%" />
+      <p align="center"><b>BI Dashboard</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/funnel-analysis.png" alt="ABI Funnel Analysis" title="Funnel Analysis" width="100%" />
+      <p align="center"><b>Funnel Analysis</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/retention-analysis.png" alt="ABI Cohort Retention Analysis" title="Retention Analysis" width="100%" />
+      <p align="center"><b>Retention Analysis</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/path-analysis.png" alt="ABI User Path Analysis" title="User Path Analysis" width="100%" />
+      <p align="center"><b>User Path Analysis</b></p>
+    </td>
+  </tr>
+</table>
+
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis" title="Distribution Analysis" width="100%" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis" title="Attribution Analysis" width="100%" />
+      <p align="center"><b>Attribution</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Cohort Analysis" title="LTV & ROI Analysis" width="100%" />
+      <p align="center"><b>LTV & ROI</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis" title="Lifecycle Analysis" width="100%" />
+      <p align="center"><b>Lifecycle</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis" title="Ranklist Analysis" width="100%" />
+      <p align="center"><b>TopN Ranklist</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/concurrency-analysis.png" alt="ABI PCU/ACU Concurrency Analysis" title="Concurrency Analysis" width="100%" />
+      <p align="center"><b>Concurrency (PCU/ACU)</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Sandbox" title="Self-Service SQL" width="100%" />
+      <p align="center"><b>Self-Service SQL</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/user-profile-timeline.png" alt="ABI Customer 360 Profile" title="Customer 360" width="100%" />
+      <p align="center"><b>Customer 360° & Timeline</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/audience-segments.png" alt="ABI Audience Segmentation" title="Audience Segments" width="100%" />
+      <p align="center"><b>Audience Segments</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/meta-events-governance.png" alt="ABI Metadata Governance" title="Metadata Governance" width="100%" />
+      <p align="center"><b>Metadata Governance</b></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/sdk-live-playground.png" alt="ABI Live SDK Playground" title="Live SDK Playground" width="100%" />
+      <p align="center"><b>Live SDK Playground</b></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🔍 RBAC Role & Permission Tree</b></summary>
+<br />
+<img src="docs/readme/rbac-permission-tree.png" alt="ABI Enterprise RBAC Permission Tree" title="RBAC Permission Management" width="100%" />
+</details>
+
+---
+
+<a id="architecture"></a>
+
+## 🏗️ Seni Bina Teknikal
+
+Seni bina 4-lapisan: **Gerbang Pengambilan Keserentakan Tinggi + Pemprosesan Strim Masa Nyata + OLAP Lajur Bervektor + Ruang Kerja Web Moden**.
+
+```mermaid
+flowchart TB
+    subgraph Collect["1. Multi-Platform Data Collection"]
+        Client["Client SDKs
+Web / iOS / Android / Flutter / Mini-Programs / Game Engines"]
+        Server["Server SDKs
+Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
+        Import["Log Collectors & Batch Importers"]
+    end
+
+    subgraph Pipeline["2. Real-Time Ingest & Stream Processing"]
+        Gateway["High-Concurrency Ingest Gateway (Go)"]
+        MQ[("Apache Kafka
+Streaming Message Buffer")]
+        Stream["Apache Flink Streaming Engine
+Cleansing · Schema Validation · Cross-Device ID Merge"]
+    end
+
+    subgraph DataStore["3. Storage & OLAP Engine"]
+        OLAP[("StarRocks
+Columnar OLAP for Events & User Profiles")]
+        RDBMS[("MySQL
+Metadata · Dashboards · RBAC & System Config")]
+        Cache[("Redis
+Session Store · Distributed Cache & Rate Limiting")]
+    end
+
+    subgraph Application["4. Analytics Service & Visual Workbench"]
+        API["Admin & Analytics API (Go)
+Query Compiler · Segment Scheduler · Project Isolation"]
+        Web["ABI Web Workbench (React + TypeScript)
+13 Analytics Models · BI Dashboards · Governance"]
+    end
+
+    Client & Server & Import -->|"Compressed Batch Ingest"| Gateway
+    Gateway --> MQ
+    MQ --> Stream
+    Stream -->|"Real-Time Sink"| OLAP
+    Stream <-->|"Metadata & Identity Sync"| RDBMS
+
+    Web <-->|"RESTful API"| API
+    API -->|"Sub-Second Vectorized Queries"| OLAP
+    API <--> RDBMS
+    API <--> Cache
+```
+
+---
+
+<a id="sdks"></a>
+
+## 📦 Ekosistem SDK Berbilang Platform
+
+SDK lengkap merentas 14+ platform — lihat **[Dokumentasi & Sumber SDK](abi.sdk/README.en.md)**: Web/H5/React Native, iOS/Android/Flutter, Unity/Unreal/Cocos dan Go/Java/Python/Node.js/C#/PHP/Ruby/Lua.
+
+---
+
+<a id="contact"></a>
+
+## 📬 Lesen Komersial & Pertanyaan
+
+ABI tersedia untuk **lesen komersial perusahaan, penghantaran kod sumber penuh, penempatan peribadi dan pembangunan tersuai**. Hubungi kami untuk demo atau sebut harga:
+
+- **E-mel Jualan & Lesen**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+
+---
+
+<div align="center">
+
+**[简体中文](README.md)** · **[繁體中文](README.zh-TW.md)** · **[English](README.en.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
+
+<sub>Keywords: User Behavior Analytics (UBA), Product Analytics, Business Intelligence (BI), Event Tracking, Funnel Analysis, Cohort Retention, Multi-Touch Attribution, LTV & ROI, Lifecycle Analysis, PCU/ACU Concurrency, Self-Service SQL, User Path Sankey, Customer 360, Audience Segmentation, StarRocks OLAP, Apache Flink, Self-Hosted Analytics Platform</sub>
+
+</div>

@@ -10,7 +10,7 @@ Hợp nhất **Theo dõi sự kiện Đa nền tảng · Xử lý luồng Thời
 
 <p>
   <strong>🌐 Язык / Ngôn ngữ / Language:</strong>
-  <a href="README.md">简体中文</a> ·
+    <a href="README.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.en.md">English</a> ·
   <a href="README.ja.md">日本語</a> ·
@@ -19,10 +19,17 @@ Hợp nhất **Theo dõi sự kiện Đa nền tảng · Xử lý luồng Thời
   <a href="README.pt.md">Português</a> ·
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="README.nl.md">Nederlands</a> ·
+  <a href="README.pl.md">Polski</a> ·
   <a href="README.ru.md">Русский</a> ·
+  <a href="README.tr.md">Türkçe</a> ·
+  <a href="README.ar.md">العربية</a> ·
+  <a href="README.hi.md">हिन्दी</a> ·
   <a href="README.vi.md"><b>Tiếng Việt</b></a> ·
   <a href="README.th.md">ไทย</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a>
+  <a href="README.id.md">Bahasa Indonesia</a> ·
+  <a href="README.ms.md">Bahasa Melayu</a>
 </p>
 
 <p>
@@ -319,7 +326,7 @@ Nếu bạn quan tâm đến việc mua ABI, yêu cầu bản demo trực tiếp
 
 <div align="center">
 
-**[简体中文](README.md)** · **[繁體中文](README.zh-TW.md)** · **[English](README.en.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Русский](README.ru.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)**
+**[简体中文](README.md)** · **[繁體中文](README.zh-TW.md)** · **[English](README.en.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
 
 <sub>Từ khóa: Phân tích hành vi người dùng, UBA, Phân tích sản phẩm, Business Intelligence, Bảng điều khiển BI, Nền tảng phân tích Self-Hosted, SDK theo dõi sự kiện, Phân tích phễu, Giữ chân đoàn hệ, Biểu đồ luồng Sankey người dùng, Chân dung khách hàng 360, Phân khúc đối tượng, CDP, StarRocks OLAP, Apache Flink, RBAC doanh nghiệp</sub>
 
