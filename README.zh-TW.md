@@ -39,7 +39,7 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/官方網站-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方網站 https://web.letjs.com" /></a>
+  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/官方網站-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方網站 https://www.letjs.com" /></a>
   <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/線上試用-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI 線上試用 https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/商業購買諮詢-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="聯絡購買 baidushanxivip@gmail.com" /></a>
 </p>
@@ -323,7 +323,7 @@ Session 管理 · 分散式快取與存取限流")]
 本專案支援 **企業商業授權、完整原始碼交付、私有化部署實施及客製化二次開發**。  
 如果您對該平台感興趣，希望預約展示、了解商業版本報價或購買系統，歡迎隨時透過電子郵件聯絡：
 
-- **官方網站**：**[https://web.letjs.com](https://web.letjs.com)**
+- **官方網站**：**[https://www.letjs.com](https://www.letjs.com)**
 - **線上體驗 / 自助試用**：**[https://abi.letjs.com](https://abi.letjs.com)**
 - **購買與商務聯絡信箱**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **聯絡電話**：`13190020304`

@@ -39,7 +39,7 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/Website-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://www.letjs.com" /></a>
   <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/상용_도입_문의-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="구매 및 도입 문의 baidushanxivip@gmail.com" /></a>
 </p>
@@ -323,7 +323,7 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 본 프로젝트는 **기업 상용 라이선스, 전체 소스코드 공급, 프라이빗 온프레미스 구축 지원 및 맞춤형 커스텀 개발**을 지원합니다.  
 플랫폼 도입 데모 시연 예약, 상용 버전 견적 확인 또는 시스템 라이선스 구매에 관심이 있으시면 언제든지 이메일로 문의해 주시기 바랍니다:
 
-- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Official Website**: **[https://www.letjs.com](https://www.letjs.com)**
 - **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
 - **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **Phone**: `13190020304`

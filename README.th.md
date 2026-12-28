@@ -39,7 +39,7 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/Website-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://www.letjs.com" /></a>
   <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Purchase_%26_Inquiries-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="ติดต่อ baidushanxivip@gmail.com เพื่อสั่งซื้อ" /></a>
 </p>
@@ -323,7 +323,7 @@ OLAP แบบคอลัมน์เรียลไทม์สำหรับ
 ABI พร้อมสำหรับการ **อนุญาตใช้งานเชิงพาณิชย์ (Commercial Licensing), การส่งมอบซอร์สโค้ดฉบับสมบูรณ์, การสนับสนุนการติดตั้งแบบ Private / On-Premise, และการพัฒนาต่อยอดแบบปรับแต่งเฉพาะสำหรับองค์กร**  
 หากท่านสนใจสั่งซื้อ ABI ต้องการนัดหมายเพื่อชมการสาธิตระบบสด หรือสอบถามเกี่ยวกับตัวเลือกสิทธิ์การใช้งานระดับองค์กร โปรดติดต่อเราทางอีเมล:
 
-- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Official Website**: **[https://www.letjs.com](https://www.letjs.com)**
 - **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
 - **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **Phone**: `13190020304`

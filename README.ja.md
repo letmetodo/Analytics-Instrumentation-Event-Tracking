@@ -39,7 +39,7 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/公式サイト-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 公式サイト https://web.letjs.com" /></a>
+  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/公式サイト-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 公式サイト https://www.letjs.com" /></a>
   <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/オンライン体験-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI オンライン体験 https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/商用ライセンスのお問い合わせ-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="お問い合わせ baidushanxivip@gmail.com" /></a>
 </p>
@@ -339,7 +339,7 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 本プラットフォームは **企業向け商用ライセンス、フルソースコード提供、オンプレミス構築支援、カスタマイズ開発** に対応しています。  
 デモのご予約、お見積り、導入に関するご相談は下記メールアドレスまでお気軽にお問い合わせください：
 
-- **公式サイト**：**[https://web.letjs.com](https://web.letjs.com)**
+- **公式サイト**：**[https://www.letjs.com](https://www.letjs.com)**
 - **オンライン体験 / トライアル**：**[https://abi.letjs.com](https://abi.letjs.com)**
 - **ご購入・お問い合わせメール**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **お電話**：`13190020304`

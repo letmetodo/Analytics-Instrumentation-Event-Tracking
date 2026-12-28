@@ -38,7 +38,7 @@ Unificando **Coleta de Eventos Multiplataforma · Processamento em Fluxo em Temp
   <img src="https://img.shields.io/badge/Streaming-Apache_Flink_%7C_Kafka-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Streaming Flink Kafka" />
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="OLAP StarRocks" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Plataformas-10B981?style=flat-square" alt="SDKs para mais de 14 plataformas" />
-  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/Website-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://www.letjs.com" /></a>
   <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Vendas_e_Consultas-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contato baidushanxivip@gmail.com para compras" /></a>
 </p>
@@ -322,7 +322,7 @@ SDKs completos de coleta de dados com documentação multilíngue e exemplos int
 O ABI está disponível para **licenciamento comercial, entrega completa de código-fonte, assistência de implantação privada / on-premise e desenvolvimento corporativo personalizado**.  
 Se você tiver interesse em adquirir o ABI, solicitar uma demonstração ao vivo ou discutir opções de licenciamento empresarial, entre em contato por e-mail:
 
-- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Official Website**: **[https://www.letjs.com](https://www.letjs.com)**
 - **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
 - **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **Phone**: `13190020304`
