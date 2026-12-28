@@ -38,6 +38,8 @@ Unificando **Captura de eventos multiplataforma · Procesamiento en flujo en tie
   <img src="https://img.shields.io/badge/Streaming-Apache_Flink_%7C_Kafka-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Streaming Flink Kafka" />
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="OLAP StarRocks" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Plataformas-10B981?style=flat-square" alt="SDKs para más de 14 plataformas" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Compras_y_Consultas-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contactar a baidushanxivip@gmail.com para compras" /></a>
 </p>
 
@@ -320,7 +322,11 @@ SDKs completos de recolección de datos con documentación multilingüe y ejempl
 ABI está disponible para **licencias comerciales, entrega de código fuente completo, asistencia para despliegue privado / on-premise y desarrollo empresarial personalizado**.  
 Si está interesado en adquirir ABI, solicitar una demostración en vivo o consultar opciones de licenciamiento empresarial, comuníquese por correo electrónico:
 
-- **Contacto Comercial y de Compras**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 

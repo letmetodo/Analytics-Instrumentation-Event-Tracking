@@ -39,6 +39,8 @@ Unifying **Cross-Platform Event Tracking · Real-Time Streaming ETL · High-Spee
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Commercial_Inquiry-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contact baidushanxivip@gmail.com" /></a>
 </p>
 
@@ -337,7 +339,11 @@ Comprehensive cross-platform SDKs with documentation in 13 languages and interac
 ABI is available for **enterprise commercial licensing, full source-code delivery, private deployment, and custom development**.  
 To request a live demo, pricing details, or commercial licensing, please contact us via email:
 
-- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 

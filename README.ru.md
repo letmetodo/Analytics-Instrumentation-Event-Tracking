@@ -39,6 +39,8 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Мультиплатформенных SDK" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Коммерческая_лицензия-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Контакты для покупки baidushanxivip@gmail.com" /></a>
 </p>
 
@@ -321,7 +323,11 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 Платформа ABI доступна для **коммерческого лицензирования, поставки полного исходного кода, содействия в развертывании в приватном облаке или локальной инфраструктуре (on-premise), а также заказной корпоративной доработки**.  
 Если вы заинтересованы в приобретении ABI, запросе демонстрации или обсуждении вариантов корпоративной лицензии, свяжитесь с нами по электронной почте:
 
-- **Контакты для приобретения и деловых вопросов**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 

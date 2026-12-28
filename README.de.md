@@ -38,6 +38,8 @@ Vereint **Multi-Plattform-Ereigniserfassung · Echtzeit-Stream-Processing · Vek
   <img src="https://img.shields.io/badge/Streaming-Apache_Flink_%7C_Kafka-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Flink Kafka Streaming" />
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Plattformen-10B981?style=flat-square" alt="14+ Multi-Plattform SDKs" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Kauf_%26_Anfragen-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Kontaktieren Sie baidushanxivip@gmail.com für Kaufanfragen" /></a>
 </p>
 
@@ -320,7 +322,11 @@ Umfassende Datenerfassungs-SDKs mit vollständiger Dokumentation und interaktive
 ABI ist für **kommerzielle Lizenzierung, vollständige Quellcode-Lieferung, Unterstützung bei der privaten / On-Premise-Bereitstellung und individuelle Unternehmensentwicklung** verfügbar.  
 Wenn Sie daran interessiert sind, ABI zu erwerben, eine Live-Demo anzufordern oder Optionen für Unternehmenslizenzen zu besprechen, kontaktieren Sie uns gerne per E-Mail:
 
-- **Kauf- & Geschäftskontakt**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 

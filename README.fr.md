@@ -38,6 +38,8 @@ Unifie **Collecte multi-plateforme · Traitement de flux temps réel · Moteur O
   <img src="https://img.shields.io/badge/Streaming-Apache_Flink_%7C_Kafka-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Flink Kafka Streaming" />
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Plateformes-10B981?style=flat-square" alt="14+ SDKs multi-plateformes" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/Website-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Achats_%26_Renseignements-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contacter baidushanxivip@gmail.com pour l'achat" /></a>
 </p>
 
@@ -320,7 +322,11 @@ Des SDKs de collecte de données complets avec une documentation intégrale et d
 ABI est disponible pour **l'octroi de licences commerciales, la livraison intégrale du code source, l'assistance au déploiement privé / sur site (on-premise) et le développement sur mesure pour les entreprises**.  
 Si vous souhaitez acquérir ABI, demander une démonstration en direct ou discuter des options de licences d'entreprise, veuillez nous contacter par e-mail :
 
-- **Contact commercial et achats** : **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **Official Website**: **[https://web.letjs.com](https://web.letjs.com)**
+- **Live Demo / Free Trial**: **[https://abi.letjs.com](https://abi.letjs.com)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 

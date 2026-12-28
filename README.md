@@ -39,6 +39,8 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
+  <a href="https://web.letjs.com"><img src="https://img.shields.io/badge/官方网站-web.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方网站 https://web.letjs.com" /></a>
+  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/在线试用-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI 在线试用 https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/商业购买咨询-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="联系购买 baidushanxivip@gmail.com" /></a>
 </p>
 
@@ -337,7 +339,11 @@ Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
 本项目支持 **企业商业授权、完整源码交付、私有化部署实施及定制化二次开发**。  
 如果您对该平台感兴趣，希望预约演示、了解商业版本报价或购买系统，欢迎随时通过邮件联系：
 
-- **购买与商务联系邮箱**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)**
+- **官方网站**：**[https://web.letjs.com](https://web.letjs.com)**
+- **在线体验 / 自助试用**：**[https://abi.letjs.com](https://abi.letjs.com)**
+- **购买与商务联系邮箱**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **联系电话**：`13190020304`
+- **在线 QQ**：`547634231`
 
 ---
 
