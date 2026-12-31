@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="docs/readme/abi-logo.svg" alt="ABI 用户行为分析与商业智能平台 Logo" title="ABI - 企业级用户行为分析与 BI 平台" width="84" height="84" />
+<img src="docs/readme/abi-logo.svg" alt="ABI User Behavior Analytics & Business Intelligence Platform Logo" title="ABI - Enterprise UBA & BI Platform" width="84" height="84" />
 
-# ABI — 企业级用户行为分析（UBA）与商业智能（BI）平台
+# ABI — Enterprise User Behavior Analytics (UBA) & Business Intelligence (BI) Platform
 
-**面向产品增长、精细化运营、游戏发行与数据团队打造的一站式私有化数据分析系统**
+**An all-in-one, self-hosted analytics platform built for product growth, lifecycle operations, game publishing, and data teams**
 
-集 **全端埋点采集 · 实时流式处理 · 海量 OLAP 分析 · 十三大行为与增长分析模型 · 自助 SQL · 交互式 BI 看板 · 智能告警与定时订阅 · 企业级权限治理** 于一体
+Unifying **Cross-Platform Event Tracking · Real-Time Streaming ETL · High-Speed OLAP · 13 Behavioral & Growth Models · Self-Service SQL · Interactive BI Dashboards · Smart Alerts & Subscriptions · Enterprise RBAC**
 
 <p>
-  <strong>🌐 语言 / Language / 言語：</strong>
-    <a href="README.md"><b>简体中文</b></a> ·
+  <strong>🌐 Language / 语言 / 言語:</strong>
+      <a href="README.md"><b>English</b></a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.en.md">English</a> ·
   <a href="README.ja.md">日本語</a> ·
   <a href="README.ko.md">한국어</a> ·
   <a href="README.es.md">Español</a> ·
@@ -39,24 +39,24 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/官方网站-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方网站 https://www.letjs.com" /></a>
-  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/在线试用-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI 在线试用 https://abi.letjs.com" /></a>
-  <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/商业购买咨询-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="联系购买 baidushanxivip@gmail.com" /></a>
+  <a href="https://www.letjs.com/en/"><img src="https://img.shields.io/badge/Website-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI Official Website https://www.letjs.com" /></a>
+  <a href="https://www.letjs.com/en/trial/"><img src="https://img.shields.io/badge/Live_Demo-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI Live Demo https://abi.letjs.com" /></a>
+  <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/Commercial_Inquiry-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="Contact baidushanxivip@gmail.com" /></a>
 </p>
 
 <p>
-  <a href="#features">基础功能</a> •
-  <a href="#models">十三大分析模型</a> •
-  <a href="#scenarios">应用场景</a> •
-  <a href="#screenshots">模块截图</a> •
-  <a href="#architecture">技术架构</a> •
-  <a href="#sdks">多端采集</a> •
-  <a href="#contact">购买与联系</a>
+  <a href="#features">Core Features</a> •
+  <a href="#models">13 Analytics Models</a> •
+  <a href="#scenarios">Use Cases</a> •
+  <a href="#screenshots">Screenshots</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#sdks">Multi-Platform SDKs</a> •
+  <a href="#contact">Licensing & Contact</a>
 </p>
 
 <br />
 
-<img src="docs/readme/signin-portal.png" alt="ABI 用户行为分析与商业智能数据工作台登录门户" title="ABI 数据分析平台" width="100%" />
+<img src="docs/readme/signin-portal.png" alt="ABI Enterprise User Behavior Analytics & BI Platform Sign-In Portal" title="ABI Analytics Platform" width="100%" />
 
 </div>
 
@@ -64,293 +64,306 @@
 
 <a id="features"></a>
 
-## ✨ 基础功能介绍
+## ✨ Core Features
 
-**ABI（AnyLink Behavioral Intelligence）** 是一套开箱即用的企业级 **用户行为分析（User Behavior Analytics, UBA）与商业智能（Business Intelligence, BI）** 一体化数据分析平台。系统打通从「全端埋点数据采集 → 实时流式清洗入库 → 多模型自助探索与 SQL 分析 → 用户画像分群与 BI 看板决策」的完整业务闭环，支持私有化部署，助力企业实现数据自主可控与业务持续增长。
+**ABI (AnyLink Behavioral Intelligence)** is an out-of-the-box, enterprise-grade **User Behavior Analytics (UBA)** and **Business Intelligence (BI)** platform. It connects the entire analytics lifecycle — from multi-platform event instrumentation and real-time stream processing to self-service exploration, SQL querying, customer segmentation, and collaborative BI dashboards — with full support for private cloud and on-premise deployment.
 
-| 功能模块 | 核心能力说明 |
+| Module | Capabilities |
 | :--- | :--- |
-| **📊 十三大自助分析模型** | 覆盖 **事件分析**（多指标公式、同比/环比、异常检测与四象限视图）、**漏斗分析**、**留存分析**、**路径分析**、**分布分析**、**间隔分析**、**用户属性分析**，以及全新升级的 **归因分析**、**LTV 与 ROI 分析**、**生命周期分析**、**同时在线并发分析（PCU/ACU）**、**TopN 排行榜分析** 与 **自助 SQL 沙箱查询**。 |
-| **🎯 用户 360° 画像与人群运营** | 自动打通匿名访客设备与实名登录账号的跨端身份，提供 **单用户 360° 档案与行为时间线回溯**；支持 **条件规则圈选分群**、**离线名单导入分群**、**分析结果一键存为分群** 以及 **动态用户标签管理**（支持定时自动更新）。 |
-| **🧩 全模型交互式 BI 看板** | 支持多业务空间与文件夹分级管理，全面支持 **13 类分析模型组件** 自由拖拽混排、看板级全局时间与筛选联动、多视图展示以及团队成员共享协作。 |
-| **🔌 数据资产与埋点治理** | 集中管理多项目、多时区、事件定义、属性字典与业务指标；内置 **租户只读 SQL 沙箱** 与 **在线接入联调工具**（支持模拟上报与实时校验），并提供入库数据日志与异常数据排查视图。 |
-| **🔔 智能监控告警与定时订阅** | 支持核心指标阈值与异常波动 **多分组告警规则**，提供 **定时报表与看板订阅推送**（摘要卡片 + CSV 附件），无缝对接飞书、邮件及自定义 Webhook 通道。 |
-| **🔐 企业级权限与国际化体验** | 提供用户、角色及「菜单 / 页面 / 按钮」细粒度 RBAC 权限管控，支持多项目数据隔离与操作审计日志；原生支持 **13 种语言** 切换、亮暗双主题及防泄密界面水印。 |
+| **📊 13 Self-Service Analytics Models** | Includes **Event Analysis** (multi-metric formulas, YoY/MoM, anomaly detection & quadrant views), **Funnel**, **Retention**, **User Path**, **Distribution**, **Interval**, and **User Property Analysis**, plus **Multi-Touch Attribution**, **LTV & ROI**, **User Lifecycle**, **PCU/ACU Concurrency**, **TopN Ranklist**, and **Self-Service SQL Sandbox**. |
+| **🎯 Customer 360° & Segmentation** | Unifies anonymous device IDs and authenticated user accounts across platforms; provides **Customer 360° profiles & behavioral timelines**, **rule-based dynamic segments**, **offline batch imports**, **one-click segment saving from charts**, and **scheduled dynamic user tags**. |
+| **🧩 All-Model Interactive BI Dashboards** | Multi-workspace folder organization, drag-and-drop grid layouts supporting **all 13 analytics models**, dashboard-wide time/filter synchronization, compact chart modes, and team sharing. |
+| **🔌 Metadata & Tracking Governance** | Centralized multi-project, multi-timezone event dictionaries, property schemas, and business metrics; built-in **Tenant Read-Only SQL Sandbox** and **Live SDK Debug Playground** for payload validation, plus ingestion & error observability logs. |
+| **🔔 Smart Alerts & Scheduled Subscriptions** | Multi-group **metric threshold & anomaly alerting**, plus **scheduled report and dashboard subscriptions** (summary cards + CSV attachments) delivered via Feishu, Email, and custom Webhooks. |
+| **🔐 Enterprise RBAC & Global UX** | Fine-grained user, role, and **Menu / Page / Button RBAC** permissions, strict project-level data isolation, and audit logs; native **13-language UI**, Light/Dark themes, and anti-leakage screen watermarks. |
 
 ---
 
 <a id="models"></a>
 
-## 🧠 十三大行为与数据科学分析模型
+## 🧠 13 Behavioral & Data Science Analytics Models
 
-| 模型类别 | 模型名称 | 核心分析能力 |
+| Category | Models | Key Capabilities |
 | :--- | :--- | :--- |
-| **基础行为洞察** | **事件分析 / 用户属性分析** | 多指标聚合与四则公式计算、同比/环比对比、多维分组下钻、异常波动识别与四象限分析 |
-| **转化与留存** | **漏斗分析 / 留存分析 / 间隔分析** | 多步骤转化与流失拆解、队列留存热力矩阵与衰减曲线、关键行为转化耗时分布 |
-| **流转与分布** | **路径分析 / 分布分析** | 正向与逆向多步桑基流向图、高频路径排行、频次/金额/时长区间分布统计 |
-| **增长与归因** | **归因分析 / 排行榜分析** | 支持首次、末次、线性、位置（U型）及时间衰减等多触点归因；多指标 TopN 实时排行与大 R 用户定位 |
-| **变现与周期** | **LTV 与 ROI / 生命周期分析** | 队列生命周期价值累计曲线、CAC 成本回收与回本周期评估；新增/留存/回流/流失全周期阶段分布 |
-| **实时与高阶** | **同时在线分析 / 自助 SQL 查询** | 游戏与实时互动业务 PCU 峰值与 ACU 平均同时在线趋势；租户级只读 SQL 沙箱、模板库与一键图表可视化 |
+| **Core Behavior** | **Event / User Property Analysis** | Multi-metric formulas, period-over-period comparisons, multi-dimensional breakdowns, anomaly detection, and quadrant analysis |
+| **Conversion & Retention** | **Funnel / Retention / Interval Analysis** | Multi-step conversion & drop-off diagnostics, cohort retention heatmaps & decay curves, conversion time-to-complete distributions |
+| **Flow & Distribution** | **User Path / Distribution Analysis** | Forward & reverse multi-step Sankey flow diagrams, top journey rankings, and frequency/amount/duration bucket distributions |
+| **Growth & Attribution** | **Attribution / TopN Ranklist Analysis** | First-touch, last-touch, linear, position-based (U-shaped), and time-decay attribution; real-time multi-metric TopN user leaderboards |
+| **Monetization & Lifecycle** | **LTV & ROI / Lifecycle Analysis** | Cumulative cohort LTV growth curves, CAC payback lines & ROI milestones; New, Retained, Resurrected, and Churned user stage trends |
+| **Real-Time & Ad-Hoc** | **Concurrency (PCU/ACU) / Self-Service SQL** | Peak Concurrent Users (PCU) & Average Concurrent Users (ACU) tracking; tenant-isolated read-only SQL sandbox with templates & instant charting |
 
 ---
 
 <a id="scenarios"></a>
 
-## 🌍 典型应用场景
+## 🌍 Typical Use Cases
 
-- **互联网产品与移动应用增长（Web / App / 小程序）**：评估新功能上线效果、诊断注册与激活转化漏斗、追踪新老用户留存曲线与访问路径。
-- **电商与数字零售精细化运营**：贯通「曝光浏览 → 搜索 → 加购 → 结算 → 支付」多触点渠道归因与 LTV 回本分析，精准圈选高价值 VIP 与潜在流失客群。
-- **游戏研发与全球发行分析**：覆盖主流游戏客户端引擎与服务端埋点上报，实时监控 PCU/ACU 同时在线人数、大 R 排行榜、新手流失与付费 LTV 表现。
-- **企业私有化数据中台建设**：全套系统支持容器化快速交付与私有云部署，满足数据隐私合规、多业务线权限隔离与全球跨时区团队协作需求。
+- **Web, Mobile & Mini-Program Product Growth**: Measure feature adoption, diagnose onboarding & activation funnels, and optimize retention curves and user navigation paths.
+- **E-Commerce & Digital Retail Operations**: Attribute conversions across ad channels and touchpoints, track CAC payback and LTV cohorts, and target high-value VIPs or churn-risk segments.
+- **Game Development & Global Publishing**: Monitor real-time PCU/ACU concurrency, top-spender leaderboards, tutorial drop-offs, and cohort monetization across game engines and server SDKs.
+- **Enterprise Private Data Platform**: Containerized delivery for air-gapped or private cloud environments requiring strict data sovereignty, multi-tenant isolation, and global multi-timezone collaboration.
 
 ---
 
 <a id="screenshots"></a>
 
-## 📸 主要功能模块截图
+## 📸 Module Screenshots
 
-### 1. 事件分析工作台与全模型 BI 决策看板
+### 1. Event Analysis Workbench & All-Model BI Dashboards
 
-面向产品、运营与数据分析人员的零代码探索工作台：左侧点选指标、过滤条件与拆解维度，右侧即时呈现可视化趋势图与可下钻的数据报表，并支持将全系 13 类分析模型一键挂载至业务监控看板。
+A zero-code exploration workspace for product managers, growth teams, and analysts: select metrics, filters, and dimensions on the left to render interactive charts and drill-down tables instantly, and pin any of the 13 models to live BI dashboards.
 
-<img src="docs/readme/event-analysis.png" alt="ABI 事件分析工作台 - 多维指标趋势与分组对比报表" title="事件分析工作台" width="100%" />
+<img src="docs/readme/event-analysis.png" alt="ABI Event Analysis Workbench - Multi-Dimensional Trend Charts and Breakdown Tables" title="Event Analysis Workbench" width="100%" />
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/dashboard-workspace.png" alt="ABI 商业智能 BI 看板工作台 - 多模型图表混排与全局时间过滤" title="BI 看板工作台" width="100%" />
-      <p align="center"><b>BI 看板工作台</b>：全模型自由拖拽编排、空间目录管理与全局时间联动</p>
+      <img src="docs/readme/dashboard-workspace.png" alt="ABI BI Dashboard Workspace - All-Model Drag-and-Drop Grid and Global Filters" title="BI Dashboard Workspace" width="100%" />
+      <p align="center"><b>BI Dashboard Workspace</b>: Multi-model drag-and-drop layout, workspace folders, and global time/filter sync</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/funnel-analysis.png" alt="ABI 漏斗转化分析 - 多步骤转化率与流失分析" title="漏斗转化分析" width="100%" />
-      <p align="center"><b>漏斗转化分析</b>：灵活设定转化窗口期，直观洞察各关键步骤的转化与流失</p>
+      <img src="docs/readme/funnel-analysis.png" alt="ABI Funnel Analysis - Multi-Step Conversion Rates and Drop-Off Insights" title="Funnel Analysis" width="100%" />
+      <p align="center"><b>Funnel Analysis</b>: Configurable conversion windows to pinpoint step-by-step conversion and drop-off</p>
     </td>
   </tr>
 </table>
 
-### 2. 留存追踪、路径探索与分布洞察
+### 2. Cohort Retention, User Path & Distribution Insights
 
-针对用户活跃留存、页面流转与消费/频次区间提供专项可视化模型，快速识别高留存渠道特征、高频转化路径及核心分布区间（支持自适应分位分桶）。
+Dedicated visual models for tracking long-term engagement, high-converting user journeys, and frequency/amount distributions with adaptive quantile bucketing.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/retention-analysis.png" alt="ABI 队列留存分析 - 留存衰减曲线与热力矩阵表" title="留存分析" width="100%" />
-      <p align="center"><b>留存分析</b>：多期留存衰减趋势曲线与每日队列热力矩阵</p>
+      <img src="docs/readme/retention-analysis.png" alt="ABI Cohort Retention Analysis - Decay Curves and Heatmap Matrix" title="Retention Analysis" width="100%" />
+      <p align="center"><b>Retention Analysis</b>: Multi-period retention decay curves and daily/weekly/monthly cohort heatmaps</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/path-analysis.png" alt="ABI 用户行为路径分析 - 多步桑基流向图与高频路径排行" title="用户路径分析" width="100%" />
-      <p align="center"><b>路径分析</b>：正向/逆向多步行为桑基流向图与高频路径统计</p>
+      <img src="docs/readme/path-analysis.png" alt="ABI User Path Analysis - Multi-Step Sankey Diagram and Top Journeys" title="User Path Analysis" width="100%" />
+      <p align="center"><b>User Path Analysis</b>: Forward and reverse Sankey flow diagrams with top-journey rankings</p>
     </td>
   </tr>
 </table>
 
-<img src="docs/readme/distribution-analysis.png" alt="ABI 分布分析 - 自适应分位分桶与各区间人数趋势" title="分布分析" width="100%" />
-<p align="center"><b>分布分析</b>：自适应分位分桶与全周期区间趋势，精准洞察用户行为频次与消费分层</p>
+<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing and Interval Trends" title="Distribution Analysis" width="100%" />
+<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing and full-period interval trends for user frequency and spend tiers</p>
 
-### 3. 增长归因、LTV 变现与用户生命周期分析
+### 3. Attribution, LTV & ROI, Lifecycle, and TopN Ranklist
 
-深入衡量渠道投放贡献、队列累计商业价值（LTV / CAC / ROI 回本线）及用户活跃生命周期阶段迁移。
+Quantify channel contribution, track CAC payback timelines, monitor user lifecycle transitions, and rank top contributors.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/attribution-analysis.png" alt="ABI 多触点归因分析 - 渠道转化贡献占比与明细" title="归因分析" width="100%" />
-      <p align="center"><b>归因分析</b>：支持首次、末次、线性、U型与衰减模型，量化各触点转化贡献</p>
+      <img src="docs/readme/attribution-analysis.png" alt="ABI Multi-Touch Attribution Analysis - Channel Conversion Contribution" title="Attribution Analysis" width="100%" />
+      <p align="center"><b>Attribution Analysis</b>: First-touch, last-touch, linear, U-shaped, and decay models for channel ROI</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV 与 ROI 分析 - 队列生命周期价值曲线与 CAC 回本线" title="LTV 与 ROI 分析" width="100%" />
-      <p align="center"><b>LTV 与 ROI 分析</b>：累计生命周期价值曲线、CAC 回本线与阶段明细矩阵</p>
+      <img src="docs/readme/ltv-analysis.png" alt="ABI LTV & ROI Analysis - Cohort Value Curves and CAC Payback Line" title="LTV & ROI Analysis" width="100%" />
+      <p align="center"><b>LTV & ROI Analysis</b>: Cumulative cohort LTV curves, CAC breakeven line, and milestone tables</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/lifecycle-analysis.png" alt="ABI 用户生命周期分析 - 新增留存回流流失分布" title="生命周期分析" width="100%" />
-      <p align="center"><b>生命周期分析</b>：直观呈现新增、留存、回流与流失用户的阶段趋势与结构</p>
+      <img src="docs/readme/lifecycle-analysis.png" alt="ABI User Lifecycle Analysis - New, Retained, Resurrected, and Churned Users" title="Lifecycle Analysis" width="100%" />
+      <p align="center"><b>Lifecycle Analysis</b>: Track New, Retained, Resurrected, and Churned user stage trends</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN 排行榜分析 - 高价值核心用户多指标实时榜单" title="排行榜分析" width="100%" />
-      <p align="center"><b>排行榜分析</b>：多指标实时 TopN 排名，快速定位核心用户并支持档案下钻</p>
+      <img src="docs/readme/ranklist-analysis.png" alt="ABI TopN Ranklist Analysis - Real-Time Multi-Metric User Leaderboard" title="Ranklist Analysis" width="100%" />
+      <p align="center"><b>TopN Ranklist Analysis</b>: Real-time multi-metric rankings with direct user profile drill-down</p>
     </td>
   </tr>
 </table>
 
-### 4. 同时在线并发监控（PCU/ACU）与自助 SQL 沙箱
+### 4. Real-Time Concurrency (PCU/ACU) & Self-Service SQL Sandbox
 
-兼顾游戏/实时互动业务并发监控与高阶分析师的自由探索需求，安全隔离且响应迅捷。
+Built for both live-ops concurrency monitoring and flexible ad-hoc SQL exploration inside a tenant-isolated sandbox.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/concurrency-analysis.png" alt="ABI 同时在线分析 - PCU 峰值在线与 ACU 平均同时在线趋势" title="同时在线分析" width="100%" />
-      <p align="center"><b>同时在线分析（PCU/ACU）</b>：毫秒级重叠计算瞬时峰值与周期平均在线人数</p>
+      <img src="docs/readme/concurrency-analysis.png" alt="ABI Concurrency Analysis - Peak Concurrent Users (PCU) and Average Concurrent Users (ACU)" title="Concurrency Analysis" width="100%" />
+      <p align="center"><b>Concurrency Analysis (PCU/ACU)</b>: Track Peak and Average Concurrent Users with peak-to-average ratios</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sql-analysis.png" alt="ABI 自助 SQL 查询工作台 - 租户只读沙箱与一键可视化图表" title="自助 SQL 分析" width="100%" />
-      <p align="center"><b>自助 SQL 查询</b>：内置多租户只读沙箱、预设模板库与结果一键图表可视化</p>
+      <img src="docs/readme/sql-analysis.png" alt="ABI Self-Service SQL Workbench - Read-Only Sandbox and Instant Visualization" title="Self-Service SQL Analysis" width="100%" />
+      <p align="center"><b>Self-Service SQL</b>: Tenant-isolated read-only SQL sandbox, preset templates, and instant charting</p>
     </td>
   </tr>
 </table>
 
-### 5. 用户 360° 档案与人群分群圈选
+### 5. Customer 360° Profiles & Audience Segmentation
 
-支持从宏观汇总报表无缝下钻至微观个体轨迹，并通过可视化规则圈选目标人群，复用于任意分析模型做交叉对比。
+Drill down seamlessly from aggregate metrics to individual user timelines, and build reusable audience segments for cross-model comparison.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/user-profile-timeline.png" alt="ABI 单用户 360 度画像与行为序列时间线" title="用户 360° 档案与行为序列" width="100%" />
-      <p align="center"><b>用户细查与行为序列</b>：统一身份绑定、用户画像属性与按时间展开的行为轨迹</p>
+      <img src="docs/readme/user-profile-timeline.png" alt="ABI Customer 360 Profile and Behavioral Event Timeline" title="Customer 360 Profile" width="100%" />
+      <p align="center"><b>Customer 360° & Timeline</b>: Unified identity graph, user properties, and chronological event stream</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/audience-segments.png" alt="ABI 用户分群圈选器 - 条件规则构建与实时人数预估" title="用户分群管理" width="100%" />
-      <p align="center"><b>用户分群管理</b>：基于属性与行为组合圈选人群，支持人数实时预览与定时更新</p>
+      <img src="docs/readme/audience-segments.png" alt="ABI Audience Segmentation Builder - Rule Composer and Live Size Estimate" title="Audience Segments" width="100%" />
+      <p align="center"><b>Audience Segments</b>: Rule-based user cohorts with real-time size preview and scheduled refresh</p>
     </td>
   </tr>
 </table>
 
-### 6. 智能监控告警、定时订阅、元数据治理与权限管理
+### 6. Smart Alerts, Subscriptions, Governance & RBAC
 
-提供自动化指标监控告警、定时报表/看板推送、规范化数据资产目录与低门槛在线模拟上报校验工具，以及完善的企业后台权限体系。
+Automate metric anomaly alerts and scheduled report delivery, maintain clean event schemas, validate tracking payloads in real time, and govern access with granular RBAC.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/report-subscriptions.png" alt="ABI 定时报表订阅推送 - 摘要卡片与多通道分发" title="定时订阅推送" width="100%" />
-      <p align="center"><b>定时订阅推送</b>：支持报表与看板按日/周/月定时推送摘要卡片与 CSV 附件</p>
+      <img src="docs/readme/report-subscriptions.png" alt="ABI Scheduled Report Subscriptions - Summary Cards and Multi-Channel Delivery" title="Scheduled Subscriptions" width="100%" />
+      <p align="center"><b>Scheduled Subscriptions</b>: Deliver daily/weekly/monthly report & dashboard summaries with CSV attachments</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/alert-rules.png" alt="ABI 智能监控告警规则管理 - 核心指标实时异常监测" title="智能告警规则" width="100%" />
-      <p align="center"><b>智能告警规则</b>：配置核心指标阈值告警，实时触发飞书/邮件/Webhook 通知</p>
+      <img src="docs/readme/alert-rules.png" alt="ABI Smart Alert Rules - Real-Time Metric Monitoring" title="Smart Alert Rules" width="100%" />
+      <p align="center"><b>Smart Alert Rules</b>: Configure metric threshold alerts with Feishu, Email, and Webhook notifications</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/readme/meta-events-governance.png" alt="ABI 元数据事件字典与埋点资产治理" title="元数据事件管理" width="100%" />
-      <p align="center"><b>元数据事件管理</b>：统一维护事件显示名称、启停状态与关联属性字典</p>
+      <img src="docs/readme/meta-events-governance.png" alt="ABI Metadata Event Dictionary and Tracking Governance" title="Metadata Governance" width="100%" />
+      <p align="center"><b>Metadata Governance</b>: Manage display names, active status, and associated property schemas</p>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/readme/sdk-live-playground.png" alt="ABI 在线数据采集接入指南与模拟联调测试" title="在线接入演练" width="100%" />
-      <p align="center"><b>在线接入演练</b>：内置报文预览与模拟上报校验，快速验证埋点接入正确性</p>
+      <img src="docs/readme/sdk-live-playground.png" alt="ABI Live SDK Integration Guide and Payload Debugger" title="Live SDK Playground" width="100%" />
+      <p align="center"><b>Live SDK Playground</b>: Interactive payload inspection and test-event validation</p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>🔍 点击展开查看：企业级角色与细粒度菜单/按钮权限配置截图</b></summary>
+<summary><b>🔍 Click to expand: Enterprise RBAC Role & Menu/Button Permission Tree</b></summary>
 <br />
-<img src="docs/readme/rbac-permission-tree.png" alt="ABI 企业级 RBAC 角色与菜单按钮权限树管理" title="角色与权限树管理" width="100%" />
-<p align="center"><b>角色权限管理</b>：支持按模块、页面及操作按钮进行可视化的树形勾选授权</p>
+<img src="docs/readme/rbac-permission-tree.png" alt="ABI Enterprise RBAC Role and Granular Permission Tree" title="RBAC Permission Management" width="100%" />
+<p align="center"><b>RBAC Permission Management</b>: Visual tree-based authorization across modules, pages, and action buttons</p>
 </details>
 
 ---
 
 <a id="architecture"></a>
 
-## 🏗️ 项目技术架构
+## 🏗️ Technical Architecture
 
-平台采用 **「高并发接入网关 + 实时流式计算 + 向量化列式分析引擎 + 现代化前后端分离工作台」** 的分层架构，兼顾大规模事件实时入库吞吐与秒级交互式多维查询体验。
+ABI adopts a decoupled four-tier architecture — **High-Concurrency Ingest Gateway + Real-Time Stream Processing + Vectorized Columnar OLAP + Modern Decoupled Web Workbench** — delivering both high-throughput event ingestion and sub-second interactive queries.
 
-### 1. 整体架构概览图
+### 1. Architecture Overview
 
 ```mermaid
 flowchart TB
-    subgraph Collect["1. 多端数据采集层"]
-        Client["客户端 SDK
-Web / iOS / Android / Flutter / 小程序 / 游戏引擎"]
-        Server["服务端 SDK
+    subgraph Collect["1. Multi-Platform Data Collection"]
+        Client["Client SDKs
+Web / iOS / Android / Flutter / Mini-Programs / Game Engines"]
+        Server["Server SDKs
 Go / Java / Python / Node.js / C# / PHP / Ruby / C++ / Lua"]
-        Import["日志采集与离线导入工具"]
+        Import["Log Collectors & Batch Importers"]
     end
 
-    subgraph Pipeline["2. 实时接入与流处理层"]
-        Gateway["高并发数据采集网关 (Go)"]
+    subgraph Pipeline["2. Real-Time Ingest & Stream Processing"]
+        Gateway["High-Concurrency Ingest Gateway (Go)"]
         MQ[("Apache Kafka
-实时消息缓冲队列")]
-        Stream["Apache Flink 流处理引擎
-实时清洗 · 动态校验 · 跨端身份合并"]
+Streaming Message Buffer")]
+        Stream["Apache Flink Streaming Engine
+Cleansing · Schema Validation · Cross-Device ID Merge"]
     end
 
-    subgraph DataStore["3. 数据存储与 OLAP 引擎层"]
+    subgraph DataStore["3. Storage & OLAP Engine"]
         OLAP[("StarRocks
-海量行为明细与用户画像实时 OLAP 分析库")]
+Columnar OLAP for Events & User Profiles")]
         RDBMS[("MySQL
-业务元数据 · 看板配置 · 权限与系统存储")]
+Metadata · Dashboards · RBAC & System Config")]
         Cache[("Redis
-会话管理 · 分布式缓存与访问限流")]
+Session Store · Distributed Cache & Rate Limiting")]
     end
 
-    subgraph Application["4. 分析服务与可视化交互层"]
-        API["管理与分析后端服务 (Go)
-查询引擎 · 人群调度 · 多项目权限管控"]
-        Web["ABI 前端工作台 (React + TypeScript)
-十三大分析模型 · 交互式看板 · 数据治理后台"]
+    subgraph Application["4. Analytics Service & Visual Workbench"]
+        API["Admin & Analytics API (Go)
+Query Compiler · Segment Scheduler · Project Isolation"]
+        Web["ABI Web Workbench (React + TypeScript)
+13 Analytics Models · BI Dashboards · Governance"]
     end
 
-    Client & Server & Import -->|"批量压缩上报"| Gateway
+    Client & Server & Import -->|"Compressed Batch Ingest"| Gateway
     Gateway --> MQ
     MQ --> Stream
-    Stream -->|"实时入库"| OLAP
-    Stream <-->|"元数据与身份映射同步"| RDBMS
+    Stream -->|"Real-Time Sink"| OLAP
+    Stream <-->|"Metadata & Identity Sync"| RDBMS
 
     Web <-->|"RESTful API"| API
-    API -->|"毫秒级向量化查询"| OLAP
+    API -->|"Sub-Second Vectorized Queries"| OLAP
     API <--> RDBMS
     API <--> Cache
 ```
 
-### 2. 核心分层说明
+### 2. Layer Responsibilities
 
-- **多端数据采集层**：提供覆盖主流客户端、服务端与游戏引擎的采集 SDK 及日志导入工具，支持本地缓存、批量压缩传输与在线校验。
-- **实时接入与流处理层**：独立的高并发采集网关负责接入鉴权与流量削峰，通过 Kafka 解耦上下游；Flink 流处理引擎实时完成数据清洗、元数据动态校验、IP 地域解析及跨端用户身份合并。
-- **存储与分析引擎层**：依托 StarRocks 列式存储与向量化引擎支撑海量事件分析、留存、归因、LTV 与大规模人群圈选；MySQL 承载业务元数据、报表配置与权限体系；Redis 负责会话与高频缓存。
-- **分析服务与前端交互层**：Go 后端将前端可视化查询条件与只读 SQL 沙箱安全转化为高效分析查询，并实现项目级数据隔离；React + TypeScript + ECharts 前端提供流畅的自助分析工作台与拖拽式 BI 看板。
+- **Data Collection Layer**: Cross-platform SDKs for web, mobile, game engines, and backend servers, plus log watchers and batch importers with local buffering and compressed batching.
+- **Ingest & Stream Processing Layer**: A dedicated Go ingest gateway handles authentication and traffic spikes, buffered by Kafka; Apache Flink performs real-time data cleansing, dynamic schema validation, GeoIP enrichment, and cross-device identity resolution.
+- **Storage & OLAP Layer**: StarRocks columnar vectorized storage powers sub-second event, funnel, retention, attribution, LTV, and cohort queries; MySQL stores metadata, dashboard layouts, and RBAC rules; Redis handles caching and rate limiting.
+- **Analytics & Presentation Layer**: The Go backend compiles visual query builders and read-only SQL sandboxes into tenant-isolated OLAP queries, while the React + TypeScript + ECharts frontend provides an intuitive workbench and drag-and-drop BI experience.
 
-### 3. 技术栈速览
+### 3. Tech Stack Summary
 
-| 领域 | 核心技术选型 | 职责概述 |
+| Layer | Technologies | Responsibilities |
 | :--- | :--- | :--- |
-| **前端工作台** | React · TypeScript · Vite · Tailwind CSS · ECharts | 十三大自助分析界面、图表可视化、拖拽栅格看板与多语言管理端 |
-| **后端服务** | Go · Gin · GORM | 后台管理服务、多模型分析查询编译、人群任务调度与高并发采集网关 |
-| **流式计算** | Java · Apache Flink · Apache Kafka | 实时埋点流清洗、动态元数据同步、跨端身份归一与原始数据归档 |
-| **存储与 OLAP** | StarRocks · MySQL · Redis | 实时列式 OLAP 分析库、关系型配置存储与高性能缓存 |
-| **部署交付** | Docker · Docker Compose · Nginx | 支持单机容器化快速部署与企业私有云集群化横向扩展 |
+| **Frontend Workbench** | React · TypeScript · Vite · Tailwind CSS · ECharts | 13 self-service analytics models, visualizations, drag-and-drop dashboards, 13-language UI |
+| **Backend Services** | Go · Gin · GORM | Admin API, multi-model SQL query compiler, segment scheduling, high-throughput ingest gateway |
+| **Stream Processing** | Java · Apache Flink · Apache Kafka | Real-time ETL, dynamic metadata sync, identity resolution, raw event archival |
+| **Storage & OLAP** | StarRocks · MySQL · Redis | Real-time columnar OLAP analytics, relational metadata/config store, distributed cache |
+| **Deployment** | Docker · Docker Compose · Nginx | Single-node containerized quickstart and horizontally scalable private-cloud clusters |
 
 ---
 
 <a id="sdks"></a>
 
-## 📦 多端数据采集生态
+## 📦 Multi-Platform Data Collection Ecosystem
 
-内置完整的跨平台数据采集 SDK 体系（配套 13 种语言接入文档与交互式示例，详见 **[SDK 接入文档与源码目录](abi.sdk/README.md)**）：
+Comprehensive cross-platform SDKs with documentation in 13 languages and interactive examples — see **[SDK Documentation & Source Directory](abi.sdk/README.en.md)**:
 
-- **Web 与跨端框架**：JavaScript / TypeScript Web SDK、App 内嵌 H5 WebView 桥接、微信小程序、React Native
-- **原生移动客户端**：iOS（Swift）、Android（Kotlin）、Flutter（Dart）
-- **游戏客户端引擎**：Unity（C#）、Unreal Engine / Cocos2d-x（C/C++）、Cocos Creator / Egret / LayaAir、Cocos2d-Lua
-- **后端服务器语言**：Go、Java、Python、Node.js、C#（.NET）、PHP、Ruby、Lua
-- **通用接口与导入**：标准 HTTP RESTful 批量上报接口、实时日志文件监听导入工具及主流日志采集模板
+- **Web & Cross-Platform**: JavaScript / TypeScript Web SDK, App H5 WebView Bridge, WeChat Mini-Program, React Native
+- **Native Mobile**: iOS (Swift), Android (Kotlin), Flutter (Dart)
+- **Game Engines**: Unity (C#), Unreal Engine / Cocos2d-x (C/C++), Cocos Creator / Egret / LayaAir, Cocos2d-Lua
+- **Backend Languages**: Go, Java, Python, Node.js, C# (.NET), PHP, Ruby, Lua
+- **Universal API & Import Tools**: Standard HTTP RESTful batch ingestion API, real-time log file tailer, and log collector templates
+
+---
+
+<a id="resources"></a>
+
+## 📚 Resources & Comparisons
+
+- **13 Analytics Models & RBAC Governance**: [Platform Capabilities](https://www.letjs.com/en/features/)
+- **Pricing & 100% Source Buyout**: [Self-Hosted vs. Managed Cloud Pricing](https://www.letjs.com/en/pricing/)
+- **14-Day Free Sandbox**: [E-Commerce, Gaming & B2B SaaS Live Demos](https://www.letjs.com/en/trial/)
+- **Industry Solutions**: [Mobile Gaming (PCU/ACU & LTV)](https://www.letjs.com/en/solutions/gaming/) · [E-Commerce Attribution](https://www.letjs.com/en/solutions/ecommerce/) · [B2B SaaS & PLG](https://www.letjs.com/en/solutions/saas/)
+- **Alternatives**: [ABI vs Mixpanel](https://www.letjs.com/en/alternatives/mixpanel/) · [ABI vs Amplitude](https://www.letjs.com/en/alternatives/amplitude/) · [ABI vs Sensors Data & ThinkingData](https://www.letjs.com/en/alternatives/sensors-data/)
+- **Engineering & TCO Guides**: [StarRocks + Flink UBA Architecture](https://www.letjs.com/en/guides/starrocks-flink-uba-architecture/) · [3-Year Self-Hosted TCO Breakdown](https://www.letjs.com/en/guides/self-hosted-analytics-tco/)
 
 ---
 
 <a id="contact"></a>
 
-## 📬 商业授权与购买咨询
+## 📬 Commercial Licensing & Inquiries
 
-本项目支持 **企业商业授权、完整源码交付、私有化部署实施及定制化二次开发**。  
-如果您对该平台感兴趣，希望预约演示、了解商业版本报价或购买系统，欢迎随时通过邮件联系：
+ABI is available for **enterprise commercial licensing, full source-code delivery, private deployment, and custom development**.  
+To request a live demo, pricing details, or commercial licensing, please contact us via email:
 
-- **官方网站**：**[https://www.letjs.com](https://www.letjs.com)**
-- **在线体验 / 自助试用**：**[https://abi.letjs.com](https://abi.letjs.com)**
-- **购买与商务联系邮箱**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
-- **联系电话**：`13190020304`
-- **在线 QQ**：`547634231`
+- **Official Website**: **[https://www.letjs.com](https://www.letjs.com)**
+- **Live Demo / Free Trial**: **[https://www.letjs.com/en/trial/](https://www.letjs.com/en/trial/)**
+- **Sales & Licensing Email**: **[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
+- **Phone**: `13190020304`
+- **QQ**: `547634231`
 
 ---
 
 <div align="center">
 
-**[简体中文](README.md)** · **[繁體中文](README.zh-TW.md)** · **[English](README.en.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
+**[English](README.md)** · **[简体中文](README.zh-CN.md)** · **[繁體中文](README.zh-TW.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
 
-<sub>Keywords: User Behavior Analytics (UBA), Product Analytics, Business Intelligence (BI), Event Tracking, Funnel Analysis, Cohort Retention, Multi-Touch Attribution, LTV & ROI, Lifecycle Analysis, PCU/ACU Concurrency, Self-Service SQL, User Path Sankey, Customer 360, Audience Segmentation, StarRocks OLAP, Apache Flink, Self-Hosted Analytics Platform, 用户行为分析系统, 埋点分析平台, 商业智能看板, 私有化数据分析</sub>
+<sub>Keywords: User Behavior Analytics (UBA), Product Analytics, Business Intelligence (BI), Event Tracking, Funnel Analysis, Cohort Retention, Multi-Touch Attribution, LTV & ROI, Lifecycle Analysis, PCU/ACU Concurrency, Self-Service SQL, User Path Sankey, Customer 360, Audience Segmentation, StarRocks OLAP, Apache Flink, Self-Hosted Analytics Platform</sub>
 
 </div>

@@ -10,9 +10,9 @@
 
 <p>
   <strong>🌐 語言 / Language：</strong>
-    <a href="README.md">简体中文</a> ·
+      <a href="README.md">English</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md"><b>繁體中文</b></a> ·
-  <a href="README.en.md">English</a> ·
   <a href="README.ja.md">日本語</a> ·
   <a href="README.ko.md">한국어</a> ·
   <a href="README.es.md">Español</a> ·
@@ -39,8 +39,8 @@
   <img src="https://img.shields.io/badge/OLAP-StarRocks-3B82F6?style=flat-square" alt="StarRocks OLAP" />
   <img src="https://img.shields.io/badge/Models-13_Analytics_Engines-6366F1?style=flat-square" alt="13 Behavioral Analytics Models" />
   <img src="https://img.shields.io/badge/SDKs-14%2B_Platforms-10B981?style=flat-square" alt="14+ Multi-Platform SDKs" />
-  <a href="https://www.letjs.com"><img src="https://img.shields.io/badge/官方網站-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方網站 https://www.letjs.com" /></a>
-  <a href="https://abi.letjs.com"><img src="https://img.shields.io/badge/線上試用-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI 線上試用 https://abi.letjs.com" /></a>
+  <a href="https://www.letjs.com/"><img src="https://img.shields.io/badge/官方網站-www.letjs.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="ABI 官方網站 https://www.letjs.com" /></a>
+  <a href="https://www.letjs.com/trial/"><img src="https://img.shields.io/badge/線上試用-abi.letjs.com-8B5CF6?style=flat-square&logo=rocket&logoColor=white" alt="ABI 線上試用 https://abi.letjs.com" /></a>
   <a href="mailto:baidushanxivip@gmail.com"><img src="https://img.shields.io/badge/商業購買諮詢-baidushanxivip%40gmail.com-F59E0B?style=flat-square&logo=gmail&logoColor=white" alt="聯絡購買 baidushanxivip@gmail.com" /></a>
 </p>
 
@@ -316,6 +316,19 @@ Session 管理 · 分散式快取與存取限流")]
 
 ---
 
+<a id="resources"></a>
+
+## 📚 更多資源與方案對比
+
+- **十三大分析模型與 RBAC 治理**：[平台核心功能全景](https://www.letjs.com/features/)
+- **商業授權與源碼買斷報價**：[私有化部署與雲端託管方案對比](https://www.letjs.com/pricing/)
+- **14 天線上自助試用沙盒**：[電商 / 遊戲 / B2B SaaS 場景即時演示](https://www.letjs.com/trial/)
+- **行業解決方案**：[移動遊戲（PCU/ACU 與 LTV）](https://www.letjs.com/solutions/gaming/) · [電商全鏈路歸因](https://www.letjs.com/solutions/ecommerce/) · [B2B SaaS 與 PLG 增長](https://www.letjs.com/solutions/saas/)
+- **產品選型對比**：[ABI vs Mixpanel](https://www.letjs.com/alternatives/mixpanel/) · [ABI vs Amplitude](https://www.letjs.com/alternatives/amplitude/) · [ABI vs 神策與數數](https://www.letjs.com/alternatives/sensors-data/)
+- **架構與 TCO 指南**：[StarRocks + Flink 即時行為分析架構](https://www.letjs.com/guides/starrocks-flink-uba-architecture/) · [三年私有化部署 TCO 成本拆解](https://www.letjs.com/guides/self-hosted-analytics-tco/)
+
+---
+
 <a id="contact"></a>
 
 ## 📬 商業授權與購買諮詢
@@ -324,7 +337,7 @@ Session 管理 · 分散式快取與存取限流")]
 如果您對該平台感興趣，希望預約展示、了解商業版本報價或購買系統，歡迎隨時透過電子郵件聯絡：
 
 - **官方網站**：**[https://www.letjs.com](https://www.letjs.com)**
-- **線上體驗 / 自助試用**：**[https://abi.letjs.com](https://abi.letjs.com)**
+- **線上體驗 / 自助試用**：**[https://www.letjs.com/trial/](https://www.letjs.com/trial/)**
 - **購買與商務聯絡信箱**：**[baidushanxivip@gmail.com](mailto:baidushanxivip@gmail.com)** / **[sales@letjs.com](mailto:sales@letjs.com)**
 - **聯絡電話**：`13190020304`
 - **線上 QQ**：`547634231`
@@ -333,7 +346,7 @@ Session 管理 · 分散式快取與存取限流")]
 
 <div align="center">
 
-**[简体中文](README.md)** · **[繁體中文](README.zh-TW.md)** · **[English](README.en.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
+**[English](README.md)** · **[简体中文](README.zh-CN.md)** · **[繁體中文](README.zh-TW.md)** · **[日本語](README.ja.md)** · **[한국어](README.ko.md)** · **[Español](README.es.md)** · **[Português](README.pt.md)** · **[Deutsch](README.de.md)** · **[Français](README.fr.md)** · **[Italiano](README.it.md)** · **[Nederlands](README.nl.md)** · **[Polski](README.pl.md)** · **[Русский](README.ru.md)** · **[Türkçe](README.tr.md)** · **[العربية](README.ar.md)** · **[हिन्दी](README.hi.md)** · **[Tiếng Việt](README.vi.md)** · **[ไทย](README.th.md)** · **[Bahasa Indonesia](README.id.md)** · **[Bahasa Melayu](README.ms.md)**
 
 <sub>Keywords: User Behavior Analytics (UBA), Product Analytics, Business Intelligence (BI), Event Tracking, Funnel Analysis, Cohort Retention, Multi-Touch Attribution, LTV & ROI, Lifecycle Analysis, PCU/ACU Concurrency, Self-Service SQL, User Path Sankey, Customer 360, Audience Segmentation, StarRocks OLAP, Apache Flink, Self-Hosted Analytics Platform, 用戶行為分析系統, 埋點分析平台, 商業智慧儀表板, 私有化數據分析</sub>
 
