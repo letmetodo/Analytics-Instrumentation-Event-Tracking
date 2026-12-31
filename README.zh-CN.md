@@ -145,8 +145,18 @@
   </tr>
 </table>
 
-<img src="docs/readme/distribution-analysis.png" alt="ABI 分布分析 - 自适应分位分桶与各区间人数趋势" title="分布分析" width="100%" />
-<p align="center"><b>分布分析</b>：自适应分位分桶与全周期区间趋势，精准洞察用户行为频次与消费分层</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/distribution-analysis.png" alt="ABI 分布分析 - 电商成交金额区间分布与趋势" title="分布分析" width="100%" />
+      <p align="center"><b>分布分析</b>：自适应分位分桶与全周期区间趋势，精准洞察用户行为频次与消费分层</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/interval-analysis.png" alt="ABI 间隔分析 - 加购到支付完成耗时分布" title="间隔分析" width="100%" />
+      <p align="center"><b>间隔分析</b>：统计关键转化步骤的中位耗时（P50）与平均耗时分布，定位效率瓶颈</p>
+    </td>
+  </tr>
+</table>
 
 ### 3. 增长归因、LTV 变现与用户生命周期分析
 

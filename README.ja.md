@@ -145,8 +145,18 @@
   </tr>
 </table>
 
-<img src="docs/readme/distribution-analysis.png" alt="ABI 分布分析 - 適応型分位バケットと区間別ユーザー推移" title="分布分析" width="100%" />
-<p align="center"><b>分布分析</b>：適応型分位バケットと全期間区間トレンドにより、行動頻度や課金層を正確に把握</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/distribution-analysis.png" alt="ABI 分布分析 - 適応型分位バケットと区間別ユーザー推移" title="分布分析" width="100%" />
+      <p align="center"><b>分布分析</b>：適応型分位バケットと全期間区間トレンドにより、行動頻度や課金層を正確に把握</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/interval-analysis.png" alt="ABI 間隔分析 - カート追加から決済完了までの所要時間分布" title="間隔分析" width="100%" />
+      <p align="center"><b>間隔分析</b>：主要ステップ間の転換所要時間（中央値 P50・平均値）の分布を可視化</p>
+    </td>
+  </tr>
+</table>
 
 ### 3. アトリビューション・LTV & ROI・ライフサイクル・ランキング
 

@@ -145,8 +145,18 @@ Dedicated visual models for tracking long-term engagement, high-converting user 
   </tr>
 </table>
 
-<img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - Adaptive Quantile Bucketing and Interval Trends" title="Distribution Analysis" width="100%" />
-<p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing and full-period interval trends for user frequency and spend tiers</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/readme/distribution-analysis.png" alt="ABI Distribution Analysis - E-Commerce Order & Spend Tiers" title="Distribution Analysis" width="100%" />
+      <p align="center"><b>Distribution Analysis</b>: Adaptive quantile bucketing &amp; full-period interval trends for order amounts and frequency</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/readme/interval-analysis.png" alt="ABI Interval Analysis - Add-to-Cart to Payment Time-to-Convert" title="Interval Analysis" width="100%" />
+      <p align="center"><b>Interval Analysis</b>: Measure median (P50) &amp; average time-to-convert across key funnel steps</p>
+    </td>
+  </tr>
+</table>
 
 ### 3. Attribution, LTV & ROI, Lifecycle, and TopN Ranklist
 
